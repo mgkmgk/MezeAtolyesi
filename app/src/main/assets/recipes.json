@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "mezes": [
     {
       "id": "haydari",
@@ -6814,6 +6814,1323 @@
       ],
       "chefTip": "Krutonları mutlaka servis anında ekleyin ki sosla temas edip yumuşamasın.",
       "pairingNote": "Tek başına doyurucu bir akşam salatasıdır."
+    },
+    {
+      "id": "islak_kek",
+      "name": "Kakaolu Islak Kek",
+      "subtitle": "Bol çikolata soslu, yumuşacık çay saati klasiği",
+      "origin": "Ev Mutfağı",
+      "category": "kekler",
+      "tags": [
+        "vejetaryen",
+        "tatli"
+      ],
+      "prepTimeMinutes": 45,
+      "difficulty": "Kolay",
+      "servingsBase": 8,
+      "coverImage": "file:///android_asset/covers/islak_kek.jpg",
+      "ingredients": [
+        {
+          "name": "Yumurta",
+          "amount": 3.0,
+          "unit": "adet",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Toz şeker",
+          "amount": 1.5,
+          "unit": "su bardağı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Süt",
+          "amount": 1.5,
+          "unit": "su bardağı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Sıvı yağ",
+          "amount": 1.0,
+          "unit": "su bardağı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Kakao",
+          "amount": 3.0,
+          "unit": "yemek kaşığı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Un",
+          "amount": 2.0,
+          "unit": "su bardağı",
+          "keyIngredient": "Un"
+        },
+        {
+          "name": "Kabartma tozu & vanilya",
+          "amount": 2.0,
+          "unit": "paket",
+          "keyIngredient": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Yumurta ve şekeri çırpın",
+          "instruction": "Oda sıcaklığındaki yumurta ve toz şekeri köpük köpük beyazlaşana dek 4 dk çırpın.",
+          "illustrationKey": "step_whisk_yogurt",
+          "timerSeconds": 240
+        },
+        {
+          "stepNumber": 2,
+          "title": "Kuru malzemeleri ekleyip pişirin",
+          "instruction": "Süt, sıvı yağ, elenmiş un, kakao ve kabartma tozunu karıştırın; yağlanmış kalıba döküp 180°C fırında 30 dk pişirin.",
+          "illustrationKey": "step_fry_veggies",
+          "timerSeconds": 1800
+        },
+        {
+          "stepNumber": 3,
+          "title": "Sıcak kakaolu sosla ıslatın",
+          "instruction": "Süt, şeker, sıvı yağ ve kakaoyu 5 dk kaynatıp dilimlenmiş ılık kekin üzerine dökün ve servis edin.",
+          "illustrationKey": "step_serve_olive_oil",
+          "timerSeconds": 300
+        }
+      ],
+      "chefTip": "Kek ılık, sos da ılık olursa sos dibine çökmeden her dilime eşit dağılır.",
+      "pairingNote": "Yanına sade Türk kahvesi veya demli çay çok yakışır."
+    },
+    {
+      "id": "havuclu_tarcinli_kek",
+      "name": "Havuçlu Tarçınlı Cevizli Kek",
+      "subtitle": "Bol cevizli, tarçın kokulu nemli kış keki",
+      "origin": "Ev Mutfağı",
+      "category": "kekler",
+      "tags": [
+        "vejetaryen",
+        "tatli"
+      ],
+      "prepTimeMinutes": 50,
+      "difficulty": "Kolay",
+      "servingsBase": 8,
+      "coverImage": "file:///android_asset/covers/havuclu_tarcinli_kek.jpg",
+      "ingredients": [
+        {
+          "name": "Yumurta",
+          "amount": 3.0,
+          "unit": "adet",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Toz şeker",
+          "amount": 1.0,
+          "unit": "su bardağı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Süt & sıvı yağ",
+          "amount": 1.5,
+          "unit": "su bardağı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Havuç (ince rendelenmiş)",
+          "amount": 2.0,
+          "unit": "adet",
+          "keyIngredient": "Havuç"
+        },
+        {
+          "name": "Ceviz içi (iri kırılmış)",
+          "amount": 1.0,
+          "unit": "su bardağı",
+          "keyIngredient": "Ceviz"
+        },
+        {
+          "name": "Tarçın & kabartma tozu",
+          "amount": 1.5,
+          "unit": "tatlı kaşığı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Un",
+          "amount": 2.5,
+          "unit": "su bardağı",
+          "keyIngredient": "Un"
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Havuç ve cevizi hazırlayın",
+          "instruction": "Havuçları ince rendeleyin, cevizleri dişe gelecek şekilde iri kırın.",
+          "illustrationKey": "step_chop_fine",
+          "timerSeconds": 0
+        },
+        {
+          "stepNumber": 2,
+          "title": "Yumurta, şeker ve sıvıları çırpın",
+          "instruction": "Yumurta ve şekeri 4 dk çırpıp süt ve yağı ekleyin; un, tarçın ve kabartma tozunu yedirin.",
+          "illustrationKey": "step_whisk_yogurt",
+          "timerSeconds": 240
+        },
+        {
+          "stepNumber": 3,
+          "title": "Havuçla birleştirip fırınlayın",
+          "instruction": "Havuç ve cevizi spatula ile karıştırıp 175°C fırında 38 dk pişirin, pudra şekeriyle sunun.",
+          "illustrationKey": "step_serve_olive_oil",
+          "timerSeconds": 2280
+        }
+      ],
+      "chefTip": "Havuçların suyunu sıkmadan eklerseniz kek günlerce nemli ve taze kalır.",
+      "pairingNote": "Üzerine labne kreması veya pudra şekeri serpebilirsiniz."
+    },
+    {
+      "id": "limonlu_hashasli_kek",
+      "name": "Limonlu Haşhaşlı Kek",
+      "subtitle": "Taze limon kabuğu aromalı ve mavi haşhaşlı ferah kek",
+      "origin": "Ege & Çay Saati",
+      "category": "kekler",
+      "tags": [
+        "vejetaryen",
+        "tatli"
+      ],
+      "prepTimeMinutes": 45,
+      "difficulty": "Kolay",
+      "servingsBase": 8,
+      "coverImage": "file:///android_asset/covers/limonlu_hashasli_kek.jpg",
+      "ingredients": [
+        {
+          "name": "Yumurta",
+          "amount": 3.0,
+          "unit": "adet",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Toz şeker",
+          "amount": 1.0,
+          "unit": "su bardağı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Yoğurt & sıvı yağ",
+          "amount": 1.5,
+          "unit": "su bardağı",
+          "keyIngredient": "Süzme yoğurt"
+        },
+        {
+          "name": "Limon (suyu ve kabuğu rendesi)",
+          "amount": 2.0,
+          "unit": "adet",
+          "keyIngredient": "Limon"
+        },
+        {
+          "name": "Mavi haşhaş tohumu",
+          "amount": 3.0,
+          "unit": "yemek kaşığı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Un & kabartma tozu",
+          "amount": 2.5,
+          "unit": "su bardağı",
+          "keyIngredient": "Un"
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Limon kabuğunu şekerle ovun",
+          "instruction": "Rendelenmiş limon kabuklarını toz şekerle 1 dk ovarak esansiyel yağını çıkarın.",
+          "illustrationKey": "step_chop_fine",
+          "timerSeconds": 60
+        },
+        {
+          "stepNumber": 2,
+          "title": "Hamuru çırpıp haşhaşı ekleyin",
+          "instruction": "Yumurta, yoğurt, sıvı yağ, limon suyu, un ve mavi haşhaşı pürüzsüz olana dek 4 dk çırpın.",
+          "illustrationKey": "step_whisk_yogurt",
+          "timerSeconds": 240
+        },
+        {
+          "stepNumber": 3,
+          "title": "Fırınlayıp limon sosuyla sunun",
+          "instruction": "175°C fırında 35 dk pişirin; soğuyunca pudra şekerli limon glaze gezdirip sunun.",
+          "illustrationKey": "step_serve_olive_oil",
+          "timerSeconds": 2100
+        }
+      ],
+      "chefTip": "Limon kabuğunu rendelerken beyaz acı kısmını almamaya dikkat edin.",
+      "pairingNote": "Ferah aromasıyla yemek sonrası bile hafif bir tatlıdır."
+    },
+    {
+      "id": "mozaik_kek",
+      "name": "Anne Usulü Mozaik Kek",
+      "subtitle": "Sade ve kakaolu hamurun mermer desenli buluşması",
+      "origin": "Klasik Ev Mutfağı",
+      "category": "kekler",
+      "tags": [
+        "vejetaryen",
+        "tatli"
+      ],
+      "prepTimeMinutes": 50,
+      "difficulty": "Kolay",
+      "servingsBase": 8,
+      "coverImage": "file:///android_asset/covers/mozaik_kek.jpg",
+      "ingredients": [
+        {
+          "name": "Yumurta",
+          "amount": 3.0,
+          "unit": "adet",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Toz şeker",
+          "amount": 1.5,
+          "unit": "su bardağı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Süt & sıvı yağ",
+          "amount": 2.0,
+          "unit": "su bardağı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Un & kabartma tozu",
+          "amount": 2.5,
+          "unit": "su bardağı",
+          "keyIngredient": "Un"
+        },
+        {
+          "name": "Kakao",
+          "amount": 2.0,
+          "unit": "yemek kaşığı",
+          "keyIngredient": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Temel kek harcını çırpın",
+          "instruction": "Yumurta ve şekeri 4 dk çırpın; süt, yağ, un ve kabartma tozunu ekleyip pürüzsüzleştirin.",
+          "illustrationKey": "step_whisk_yogurt",
+          "timerSeconds": 240
+        },
+        {
+          "stepNumber": 2,
+          "title": "Harcı ikiye bölüp kakao ekleyin",
+          "instruction": "Harcın üçte birini ayırıp kakao ve 2 kaşık sütle karıştırın; kalıba sırayla döküp kürdanla ebruli şekil verin.",
+          "illustrationKey": "step_blend_puree",
+          "timerSeconds": 0
+        },
+        {
+          "stepNumber": 3,
+          "title": "175°C fırında pişirip dilimleyin",
+          "instruction": "Önceden ısıtılmış 175°C fırında 38 dk pişirin, ılınınca dilimleyerek sunun.",
+          "illustrationKey": "step_serve_olive_oil",
+          "timerSeconds": 2280
+        }
+      ],
+      "chefTip": "İlk 25 dakika fırının kapağını hiç açmazsanız kekiniz sönmeden kabarır.",
+      "pairingNote": "Çayın yanındaki en nostaljik ev kekidir."
+    },
+    {
+      "id": "portakalli_anne_keki",
+      "name": "Portakallı Anne Keki",
+      "subtitle": "Taze portakal suyu ve kabuğuyla puf puf kabaran kek",
+      "origin": "Klasik Ev Mutfağı",
+      "category": "kekler",
+      "tags": [
+        "vejetaryen",
+        "tatli"
+      ],
+      "prepTimeMinutes": 45,
+      "difficulty": "Kolay",
+      "servingsBase": 8,
+      "coverImage": "file:///android_asset/covers/portakalli_anne_keki.jpg",
+      "ingredients": [
+        {
+          "name": "Yumurta",
+          "amount": 3.0,
+          "unit": "adet",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Toz şeker",
+          "amount": 1.0,
+          "unit": "su bardağı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Taze sıkılmış portakal suyu",
+          "amount": 1.0,
+          "unit": "su bardağı",
+          "keyIngredient": "Portakal"
+        },
+        {
+          "name": "Sıvı yağ",
+          "amount": 0.75,
+          "unit": "su bardağı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Un & kabartma tozu",
+          "amount": 2.5,
+          "unit": "su bardağı",
+          "keyIngredient": "Un"
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Yumurta ve şekeri köpürtün",
+          "instruction": "Yumurta, şeker ve rendelenmiş portakal kabuğunu 4 dk mikserle çırpın.",
+          "illustrationKey": "step_whisk_yogurt",
+          "timerSeconds": 240
+        },
+        {
+          "stepNumber": 2,
+          "title": "Portakal suyu ve unu ekleyin",
+          "instruction": "Sıvı yağ, taze portakal suyu, un ve kabartma tozunu ekleyip karıştırın.",
+          "illustrationKey": "step_blend_puree",
+          "timerSeconds": 0
+        },
+        {
+          "stepNumber": 3,
+          "title": "35 dakika pişirip servis edin",
+          "instruction": "Yağlanmış kalıba döküp 175°C fırında 35 dk pişirin ve dilimleyerek sunun.",
+          "illustrationKey": "step_serve_olive_oil",
+          "timerSeconds": 2100
+        }
+      ],
+      "chefTip": "Kek kalıbını tereyağı ile yağlayıp hafifçe unlarsanız kek kalıptan tek parça çıkar.",
+      "pairingNote": "Sıcak veya soğuk her zaman yumuşacıktır."
+    },
+    {
+      "id": "elmali_tarcinli_kek",
+      "name": "Elmalı Tarçınlı Kek",
+      "subtitle": "Küp elmalı, tarçınlı ve üzeri kıtır cevizli kek",
+      "origin": "Ev Mutfağı",
+      "category": "kekler",
+      "tags": [
+        "vejetaryen",
+        "tatli"
+      ],
+      "prepTimeMinutes": 50,
+      "difficulty": "Kolay",
+      "servingsBase": 8,
+      "coverImage": "file:///android_asset/covers/elmali_tarcinli_kek.jpg",
+      "ingredients": [
+        {
+          "name": "Kırmızı veya yeşil elma",
+          "amount": 3.0,
+          "unit": "adet",
+          "keyIngredient": "Elma"
+        },
+        {
+          "name": "Yumurta",
+          "amount": 3.0,
+          "unit": "adet",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Toz şeker",
+          "amount": 1.0,
+          "unit": "su bardağı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Yoğurt & sıvı yağ",
+          "amount": 1.5,
+          "unit": "su bardağı",
+          "keyIngredient": "Süzme yoğurt"
+        },
+        {
+          "name": "Ceviz & tarçın",
+          "amount": 1.0,
+          "unit": "su bardağı",
+          "keyIngredient": "Ceviz"
+        },
+        {
+          "name": "Un & kabartma tozu",
+          "amount": 2.5,
+          "unit": "su bardağı",
+          "keyIngredient": "Un"
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Elmaları küp doğrayıp tarçınlayın",
+          "instruction": "Soyulmuş elmaları küp doğrayıp 1 tatlı kaşığı tarçınla harmanlayın.",
+          "illustrationKey": "step_chop_fine",
+          "timerSeconds": 0
+        },
+        {
+          "stepNumber": 2,
+          "title": "Kek harcını hazırlayın",
+          "instruction": "Yumurta ve şekeri 4 dk çırpın; yoğurt, sıvı yağ, un ve kabartma tozunu ekleyin.",
+          "illustrationKey": "step_whisk_yogurt",
+          "timerSeconds": 240
+        },
+        {
+          "stepNumber": 3,
+          "title": "Elma ve cevizi dizip pişirin",
+          "instruction": "Harcın üzerine tarçınlı elma ve cevizleri yayıp 175°C fırında 40 dk pişirin.",
+          "illustrationKey": "step_serve_olive_oil",
+          "timerSeconds": 2400
+        }
+      ],
+      "chefTip": "Elmaların dibe çökmemesi için harca eklemeden önce 1 yemek kaşığı una bulayabilirsiniz.",
+      "pairingNote": "Ilıkken yanında bir top vanilyalı dondurmayla harika olur."
+    },
+    {
+      "id": "revani",
+      "name": "Şerbetli Limonlu Revani",
+      "subtitle": "İrmikli, hafif limon şerbetli ve Hindistan cevizli klasik",
+      "origin": "Osmanlı & Anadolu",
+      "category": "kekler",
+      "tags": [
+        "vejetaryen",
+        "tatli"
+      ],
+      "prepTimeMinutes": 50,
+      "difficulty": "Kolay",
+      "servingsBase": 8,
+      "coverImage": "file:///android_asset/covers/revani.jpg",
+      "ingredients": [
+        {
+          "name": "İrmik",
+          "amount": 1.0,
+          "unit": "su bardağı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Un",
+          "amount": 1.0,
+          "unit": "su bardağı",
+          "keyIngredient": "Un"
+        },
+        {
+          "name": "Yumurta",
+          "amount": 3.0,
+          "unit": "adet",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Yoğurt & sıvı yağ",
+          "amount": 1.5,
+          "unit": "su bardağı",
+          "keyIngredient": "Süzme yoğurt"
+        },
+        {
+          "name": "Toz şeker & su (şerbet için)",
+          "amount": 3.0,
+          "unit": "su bardağı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Limon suyu",
+          "amount": 0.5,
+          "unit": "adet",
+          "keyIngredient": "Limon"
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Şerbeti kaynatıp soğutun",
+          "instruction": "Su ve toz şekeri 12 dk kaynatın, limon suyu ekleyip ocaktan alın ve tamamen soğumaya bırakın.",
+          "illustrationKey": "step_boil_drain",
+          "timerSeconds": 720
+        },
+        {
+          "stepNumber": 2,
+          "title": "İrmikli kek harcını çırpın",
+          "instruction": "Yumurta ve şekeri çırpın; yoğurt, yağ, irmik, un ve kabartma tozunu ekleyip 180°C fırında 30 dk pişirin.",
+          "illustrationKey": "step_whisk_yogurt",
+          "timerSeconds": 1800
+        },
+        {
+          "stepNumber": 3,
+          "title": "Sıcak keke soğuk şerbeti dökün",
+          "instruction": "Fırından çıkan sıcak revaninin üzerine soğuk şerbeti gezdirin, Hindistan ceviziyle sunun.",
+          "illustrationKey": "step_serve_olive_oil",
+          "timerSeconds": 0
+        }
+      ],
+      "chefTip": "Şerbet mutlaka buz gibi soğuk, revani ise fırından yeni çıkmış sıcak olmalıdır.",
+      "pairingNote": "Üzerine kaymak veya fıstık tozuyla şık bir davet tatlısı olur."
+    },
+    {
+      "id": "tiramisu_ev",
+      "name": "Ev Usulü Kedidili Tiramisu",
+      "subtitle": "Labne kremalı, espresso kahveli ve kakaolu İtalyan klasiği",
+      "origin": "Dünya & Yılbaşı Sofrası",
+      "category": "kekler",
+      "tags": [
+        "pisirmesiz",
+        "vejetaryen",
+        "tatli"
+      ],
+      "prepTimeMinutes": 25,
+      "difficulty": "Kolay",
+      "servingsBase": 6,
+      "coverImage": "file:///android_asset/covers/tiramisu_ev.jpg",
+      "ingredients": [
+        {
+          "name": "Kedidili bisküvi",
+          "amount": 24.0,
+          "unit": "adet",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Labne peyniri",
+          "amount": 400.0,
+          "unit": "gr",
+          "keyIngredient": "Lor peyniri"
+        },
+        {
+          "name": "Süt & un & şeker (krema için)",
+          "amount": 3.0,
+          "unit": "su bardağı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Granül kahve veya espresso",
+          "amount": 2.0,
+          "unit": "yemek kaşığı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Kakao (üzeri için)",
+          "amount": 2.0,
+          "unit": "yemek kaşığı",
+          "keyIngredient": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Muhallebiyi pişirip labneyi yedirin",
+          "instruction": "Süt, un, şeker ve yumurta sarısını 8 dk pişirin; ılınınca labne ekleyip mikserle 3 dk çırpın.",
+          "illustrationKey": "step_whisk_yogurt",
+          "timerSeconds": 480
+        },
+        {
+          "stepNumber": 2,
+          "title": "Kedidillerini kahveyle ıslatın",
+          "instruction": "Sıcak suda çözülmüş kahveye kedidili bisküvileri 2 saniye batırıp kaba dizin.",
+          "illustrationKey": "step_boil_drain",
+          "timerSeconds": 0
+        },
+        {
+          "stepNumber": 3,
+          "title": "Katmanlayıp kakao serpin",
+          "instruction": "Bisküvi ve kremayı iki kat dizin, buzdolabında dinlendirdikten sonra kakao eleyip servis edin.",
+          "illustrationKey": "step_serve_olive_oil",
+          "timerSeconds": 0
+        }
+      ],
+      "chefTip": "Kedidillerini kahvenin içinde fazla tutarsanız dağılır; sadece batırıp çıkarmanız yeterlidir.",
+      "pairingNote": "Yılbaşı ve akşam yemeklerinin en hafif kahveli tatlısıdır."
+    },
+    {
+      "id": "pisi",
+      "name": "Mayalı Puf Pişi",
+      "subtitle": "Yağ çekmeyen, içi boş kabaran sıcacık kahvaltı pişisi",
+      "origin": "Anadolu Kahvaltısı",
+      "category": "hamur_isleri",
+      "tags": [
+        "vejetaryen",
+        "hamur_isi"
+      ],
+      "prepTimeMinutes": 45,
+      "difficulty": "Kolay",
+      "servingsBase": 6,
+      "coverImage": "file:///android_asset/covers/pisi.jpg",
+      "ingredients": [
+        {
+          "name": "Un",
+          "amount": 4.0,
+          "unit": "su bardağı",
+          "keyIngredient": "Un"
+        },
+        {
+          "name": "Ilık su & süt karışımı",
+          "amount": 1.5,
+          "unit": "su bardağı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "İnstant kuru maya",
+          "amount": 1.0,
+          "unit": "paket",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Tuz & toz şeker",
+          "amount": 1.5,
+          "unit": "tatlı kaşığı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Kızartma için sıvı yağ",
+          "amount": 1.5,
+          "unit": "su bardağı",
+          "keyIngredient": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Yumuşak hamuru yoğurup mayalayın",
+          "instruction": "Ilık su, süt, maya, şeker ve unu 5 dk yoğurup üzerini örterek 30 dk mayalanmaya bırakın.",
+          "illustrationKey": "step_chop_fine",
+          "timerSeconds": 1800
+        },
+        {
+          "stepNumber": 2,
+          "title": "Bezelere ayırıp açın",
+          "instruction": "Hamurdan mandalina büyüklüğünde bezeler alıp elinizle çay tabağı boyutunda açın, ortasına delik açın.",
+          "illustrationKey": "step_whisk_yogurt",
+          "timerSeconds": 0
+        },
+        {
+          "stepNumber": 3,
+          "title": "Kızgın yağda puf puf kızartın",
+          "instruction": "Derin kızgın yağda her iki yüzünü 2'şer dakika (toplam 4 dk) altın sarısı olana dek kızartıp sunun.",
+          "illustrationKey": "step_fry_veggies",
+          "timerSeconds": 240
+        }
+      ],
+      "chefTip": "Hamurun yağ çekmemesi için yağ mutlaka iyice kızgın olmalı; orta ateşten düşürmeyin.",
+      "pairingNote": "Beyaz peynir, domates ve sıcacık çayla kahvaltının başrolüdür."
+    },
+    {
+      "id": "mayasiz_pisi",
+      "name": "10 Dakikada Mayasız Pişi",
+      "subtitle": "Kabartma tozu ve yoğurtla beklemeden yapılan çıtır pişi",
+      "origin": "Pratik Ev Mutfağı",
+      "category": "hamur_isleri",
+      "tags": [
+        "10dk",
+        "vejetaryen",
+        "hamur_isi"
+      ],
+      "prepTimeMinutes": 15,
+      "difficulty": "Kolay",
+      "servingsBase": 4,
+      "coverImage": "file:///android_asset/covers/mayasiz_pisi.jpg",
+      "ingredients": [
+        {
+          "name": "Un",
+          "amount": 3.0,
+          "unit": "su bardağı",
+          "keyIngredient": "Un"
+        },
+        {
+          "name": "Yoğurt",
+          "amount": 1.0,
+          "unit": "su bardağı",
+          "keyIngredient": "Süzme yoğurt"
+        },
+        {
+          "name": "Yumurta",
+          "amount": 1.0,
+          "unit": "adet",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Kabartma tozu",
+          "amount": 1.0,
+          "unit": "paket",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Tuz",
+          "amount": 1.0,
+          "unit": "çay kaşığı",
+          "keyIngredient": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Tüm malzemeleri yoğurun",
+          "instruction": "Yoğurt, yumurta, kabartma tozu, tuz ve unu ele yapışmayan yumuşak bir hamur olana dek 3 dk yoğurun.",
+          "illustrationKey": "step_chop_fine",
+          "timerSeconds": 180
+        },
+        {
+          "stepNumber": 2,
+          "title": "Açıp kare veya halka kesin",
+          "instruction": "Hamuru yarım cm kalınlığında merdane ile açıp bıçak veya bardakla kesin.",
+          "illustrationKey": "step_whisk_yogurt",
+          "timerSeconds": 0
+        },
+        {
+          "stepNumber": 3,
+          "title": "Kızgın yağda kızartın",
+          "instruction": "Kızgın yağda her iki yüzünü toplam 3 dk altın rengi olana dek kızartıp sıcak servis edin.",
+          "illustrationKey": "step_fry_veggies",
+          "timerSeconds": 180
+        }
+      ],
+      "chefTip": "Mayalı kadar beklemeden 10 dakikada kahvaltı sofrasına hazır olur.",
+      "pairingNote": "Reçel, bal veya peynirle çok yakışır."
+    },
+    {
+      "id": "mayali_pogaca",
+      "name": "Pamuk Gibi Mayalı Poğaça",
+      "subtitle": "Peynirli iç harçlı, ertesi gün bile yumuşacık kalan poğaça",
+      "origin": "Pastane & Ev",
+      "category": "hamur_isleri",
+      "tags": [
+        "vejetaryen",
+        "hamur_isi"
+      ],
+      "prepTimeMinutes": 60,
+      "difficulty": "Kolay",
+      "servingsBase": 8,
+      "coverImage": "file:///android_asset/covers/mayali_pogaca.jpg",
+      "ingredients": [
+        {
+          "name": "Un",
+          "amount": 5.0,
+          "unit": "su bardağı",
+          "keyIngredient": "Un"
+        },
+        {
+          "name": "Ilık süt",
+          "amount": 1.0,
+          "unit": "su bardağı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Ilık su & sıvı yağ",
+          "amount": 1.5,
+          "unit": "su bardağı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "İnstant maya & toz şeker",
+          "amount": 1.0,
+          "unit": "paket",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Beyaz peynir & maydanoz (iç harç)",
+          "amount": 150.0,
+          "unit": "gr",
+          "keyIngredient": "Beyaz peynir"
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Hamuru yoğurup 35 dk mayalayın",
+          "instruction": "Ilık süt, su, yağ, maya, şeker ve unu yoğurun; üzerini örtüp 35 dk iki katına çıkana dek mayalayın.",
+          "illustrationKey": "step_chop_fine",
+          "timerSeconds": 2100
+        },
+        {
+          "stepNumber": 2,
+          "title": "Peynirli harçla şekil verin",
+          "instruction": "Bezeleri açıp beyaz peynirli maydanozdan koyarak kapatın; tepside 10 dk daha dinlendirin.",
+          "illustrationKey": "step_whisk_yogurt",
+          "timerSeconds": 600
+        },
+        {
+          "stepNumber": 3,
+          "title": "Yumurta sarısı sürüp fırınlayın",
+          "instruction": "Üzerine yumurta sarısı ve susam sürüp 190°C fırında 22 dk kızartın ve sunun.",
+          "illustrationKey": "step_serve_olive_oil",
+          "timerSeconds": 1320
+        }
+      ],
+      "chefTip": "Fırına koymadan önce 10 dakika tepsi mayası yapmak poğaçayı pastane usulü pamuk gibi yapar.",
+      "pairingNote": "Çay saatlerinin ve kahvaltıların vazgeçilmezidir."
+    },
+    {
+      "id": "dereotlu_pogaca",
+      "name": "Dereotlu Peynirli Poğaça",
+      "subtitle": "Mayasız, kıyır kıyır dokulu 15 dakikada hazırlanan poğaça",
+      "origin": "Pratik Çay Saati",
+      "category": "hamur_isleri",
+      "tags": [
+        "vejetaryen",
+        "hamur_isi"
+      ],
+      "prepTimeMinutes": 35,
+      "difficulty": "Kolay",
+      "servingsBase": 6,
+      "coverImage": "file:///android_asset/covers/dereotlu_pogaca.jpg",
+      "ingredients": [
+        {
+          "name": "Tereyağı (oda sıcaklığında)",
+          "amount": 125.0,
+          "unit": "gr",
+          "keyIngredient": "Tereyağı"
+        },
+        {
+          "name": "Yoğurt & sıvı yağ",
+          "amount": 1.0,
+          "unit": "su bardağı",
+          "keyIngredient": "Süzme yoğurt"
+        },
+        {
+          "name": "Yumurta (1 sarısı üzerine)",
+          "amount": 2.0,
+          "unit": "adet",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Taze dereotu (ince kıyılmış)",
+          "amount": 0.5,
+          "unit": "demet",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Beyaz peynir",
+          "amount": 150.0,
+          "unit": "gr",
+          "keyIngredient": "Beyaz peynir"
+        },
+        {
+          "name": "Un & kabartma tozu",
+          "amount": 3.5,
+          "unit": "su bardağı",
+          "keyIngredient": "Un"
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Tereyağlı dereotlu hamuru yoğurun",
+          "instruction": "Tereyağı, yoğurt, sıvı yağ, yumurta, ince kıyılmış dereotu, kabartma tozu ve unu 3 dk yoğurun.",
+          "illustrationKey": "step_chop_fine",
+          "timerSeconds": 180
+        },
+        {
+          "stepNumber": 2,
+          "title": "Peynir ekleyip yuvarlayın",
+          "instruction": "Hamurdan cevizden iri parçalar alıp ortasına beyaz peynir koyarak kapatın ve tepsiye dizin.",
+          "illustrationKey": "step_whisk_yogurt",
+          "timerSeconds": 0
+        },
+        {
+          "stepNumber": 3,
+          "title": "180°C fırında 25 dk pişirin",
+          "instruction": "Üzerine yumurta sarısı ve çörek otu sürüp 180°C fırında 25 dk nar gibi kızartın.",
+          "illustrationKey": "step_serve_olive_oil",
+          "timerSeconds": 1500
+        }
+      ],
+      "chefTip": "Hamuru fazla yoğurmadan sadece toparlarsanız ağızda dağılan kıyır kıyır bir doku elde edersiniz.",
+      "pairingNote": "Mayasız olduğu için bekleme süresi yoktur."
+    },
+    {
+      "id": "patatesli_pogaca",
+      "name": "Patatesli Rulo Poğaça",
+      "subtitle": "Baharatlı patates püresi dolgulu yumuşak fırın poğaçası",
+      "origin": "Anadolu",
+      "category": "hamur_isleri",
+      "tags": [
+        "vejetaryen",
+        "hamur_isi"
+      ],
+      "prepTimeMinutes": 55,
+      "difficulty": "Orta",
+      "servingsBase": 8,
+      "coverImage": "file:///android_asset/covers/patatesli_pogaca.jpg",
+      "ingredients": [
+        {
+          "name": "Un",
+          "amount": 4.5,
+          "unit": "su bardağı",
+          "keyIngredient": "Un"
+        },
+        {
+          "name": "Ilık süt & sıvı yağ",
+          "amount": 2.0,
+          "unit": "su bardağı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "İnstant maya",
+          "amount": 1.0,
+          "unit": "paket",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Haşlanmış patates (ezilmiş)",
+          "amount": 3.0,
+          "unit": "adet",
+          "keyIngredient": "Patates"
+        },
+        {
+          "name": "Kuru soğan, salça & pul biber",
+          "amount": 1.0,
+          "unit": "adet",
+          "keyIngredient": "Soğan"
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Soğanlı patates harcını kavurun",
+          "instruction": "Soğanı salçayla kavurup ezilmiş patates, pul biber ve karabiberle 5 dk çevirin ve soğutun.",
+          "illustrationKey": "step_saute_olive_oil",
+          "timerSeconds": 300
+        },
+        {
+          "stepNumber": 2,
+          "title": "Mayalı hamuru yoğurup dinlendirin",
+          "instruction": "Süt, yağ, maya ve unu yoğurup 30 dk mayalayın; bezelerin içine patates harcı koyup kapatın.",
+          "illustrationKey": "step_chop_fine",
+          "timerSeconds": 1800
+        },
+        {
+          "stepNumber": 3,
+          "title": "Fırında kızartıp sıcak sunun",
+          "instruction": "Üzerine yumurta sarısı sürüp 190°C fırında 22 dk pişirin ve servis edin.",
+          "illustrationKey": "step_serve_olive_oil",
+          "timerSeconds": 1320
+        }
+      ],
+      "chefTip": "İç harca biraz kaşar peyniri eklemek patatesli poğaçayı daha da lezzetli yapar.",
+      "pairingNote": "Okul/ofis beslenmeleri ve piknikler için idealdir."
+    },
+    {
+      "id": "acma",
+      "name": "Pastane Usulü Tel Tel Açma",
+      "subtitle": "Tereyağı ile katlanan yumuşacık burgu açma",
+      "origin": "İstanbul Pastane",
+      "category": "hamur_isleri",
+      "tags": [
+        "vejetaryen",
+        "hamur_isi"
+      ],
+      "prepTimeMinutes": 60,
+      "difficulty": "Orta",
+      "servingsBase": 8,
+      "coverImage": "file:///android_asset/covers/acma.jpg",
+      "ingredients": [
+        {
+          "name": "Un",
+          "amount": 5.0,
+          "unit": "su bardağı",
+          "keyIngredient": "Un"
+        },
+        {
+          "name": "Ilık süt & ılık su",
+          "amount": 2.0,
+          "unit": "su bardağı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Sıvı yağ & tereyağı",
+          "amount": 125.0,
+          "unit": "gr",
+          "keyIngredient": "Tereyağı"
+        },
+        {
+          "name": "İnstant maya & toz şeker",
+          "amount": 2.0,
+          "unit": "yemek kaşığı",
+          "keyIngredient": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Yumuşak hamuru 35 dk mayalayın",
+          "instruction": "Süt, su, sıvı yağ, maya, şeker ve unu yoğurup 35 dk mayalanmaya bırakın.",
+          "illustrationKey": "step_chop_fine",
+          "timerSeconds": 2100
+        },
+        {
+          "stepNumber": 2,
+          "title": "Tereyağı sürüp burgu yapın",
+          "instruction": "Bezeleri elinizle açıp yumuşak tereyağı sürün, rulo yapıp iki ucunu burarak halka şeklinde birleştirin.",
+          "illustrationKey": "step_whisk_yogurt",
+          "timerSeconds": 0
+        },
+        {
+          "stepNumber": 3,
+          "title": "Tepsi mayası sonrası fırınlayın",
+          "instruction": "Tepside 15 dk dinlendirip yumurta sarısı ve çörek otu sürün; 190°C fırında 20 dk pişirin.",
+          "illustrationKey": "step_serve_olive_oil",
+          "timerSeconds": 1200
+        }
+      ],
+      "chefTip": "Hamurun hafifçe ele yapışır yumuşaklıkta olması açmanın tel tel ayrılmasını sağlar.",
+      "pairingNote": "Kahvaltıda sıcakken tereyağı ve reçelle enfestir."
+    },
+    {
+      "id": "katmer_gozleme",
+      "name": "Tahinli veya Peynirli Tavada Katmer",
+      "subtitle": "Mayasız hamurdan tereyağıyla katlanan çıtır tava katmeri",
+      "origin": "Anadolu & Gaziantep",
+      "category": "hamur_isleri",
+      "tags": [
+        "vejetaryen",
+        "hamur_isi"
+      ],
+      "prepTimeMinutes": 35,
+      "difficulty": "Orta",
+      "servingsBase": 4,
+      "coverImage": "file:///android_asset/covers/katmer_gozleme.jpg",
+      "ingredients": [
+        {
+          "name": "Un",
+          "amount": 3.0,
+          "unit": "su bardağı",
+          "keyIngredient": "Un"
+        },
+        {
+          "name": "Su & tuz",
+          "amount": 1.2,
+          "unit": "su bardağı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Tereyağı (eritilmiş)",
+          "amount": 80.0,
+          "unit": "gr",
+          "keyIngredient": "Tereyağı"
+        },
+        {
+          "name": "İsteğe bağlı: tahin veya beyaz peynir",
+          "amount": 100.0,
+          "unit": "gr",
+          "keyIngredient": "Tahin"
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Hamuru yoğurup 10 dk dinlendirin",
+          "instruction": "Un, su ve tuzu pürüzsüz olana dek yoğurun, bezeler yapıp 10 dk dinlendirin.",
+          "illustrationKey": "step_chop_fine",
+          "timerSeconds": 600
+        },
+        {
+          "stepNumber": 2,
+          "title": "İnce açıp yağlayarak katlayın",
+          "instruction": "Bezeleri incecik açıp eritilmiş tereyağı (ve isteğe göre tahin/peynir) sürün, zarf gibi katlayıp tekrar açın.",
+          "illustrationKey": "step_whisk_yogurt",
+          "timerSeconds": 0
+        },
+        {
+          "stepNumber": 3,
+          "title": "Kızgın tavada iki yüzünü kızartın",
+          "instruction": "Yağsız veya az tereyağlı tavada her iki yüzünü toplam 4 dk çıtırlaşana dek pişirip dilimleyin.",
+          "illustrationKey": "step_fry_veggies",
+          "timerSeconds": 240
+        }
+      ],
+      "chefTip": "Katladıktan sonra 5 dakika dinlendirirseniz hamur yırtılmadan kolayca açılır.",
+      "pairingNote": "Kat kat çıtır dokusuyla kahvaltıların yıldızıdır."
+    },
+    {
+      "id": "simit_ev",
+      "name": "Pekmezli Çıtır Ev Simidi",
+      "subtitle": "Kavrulmuş susamlı, pekmez banyolu gerçek sokak simidi",
+      "origin": "İstanbul & Ankara",
+      "category": "hamur_isleri",
+      "tags": [
+        "vegan",
+        "hamur_isi"
+      ],
+      "prepTimeMinutes": 55,
+      "difficulty": "Orta",
+      "servingsBase": 6,
+      "coverImage": "file:///android_asset/covers/simit_ev.jpg",
+      "ingredients": [
+        {
+          "name": "Un",
+          "amount": 4.0,
+          "unit": "su bardağı",
+          "keyIngredient": "Un"
+        },
+        {
+          "name": "Ilık su & instant maya",
+          "amount": 1.5,
+          "unit": "su bardağı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Üzüm pekmezi & su karışımı",
+          "amount": 0.5,
+          "unit": "su bardağı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Kavrulmuş susam",
+          "amount": 1.5,
+          "unit": "su bardağı",
+          "keyIngredient": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Sertçe simit hamurunu 30 dk mayalayın",
+          "instruction": "Un, su, maya, şeker ve tuzu yoğurup 30 dk mayalandırın.",
+          "illustrationKey": "step_chop_fine",
+          "timerSeconds": 1800
+        },
+        {
+          "stepNumber": 2,
+          "title": "İki şeridi örüp pekmeze batırın",
+          "instruction": "Hamurdan iki uzun fitil yapıp birbirine dolayın, halka kapatın; önce pekmezli suya sonra kavrulmuş susama bulayın.",
+          "illustrationKey": "step_whisk_yogurt",
+          "timerSeconds": 0
+        },
+        {
+          "stepNumber": 3,
+          "title": "200°C fırında 22 dk kızartın",
+          "instruction": "Yağlı kağıt serili tepside 200°C fırında 22 dk çıtır olana dek pişirip sıcak sunun.",
+          "illustrationKey": "step_serve_olive_oil",
+          "timerSeconds": 1320
+        }
+      ],
+      "chefTip": "Susamı önceden kuru tavada 3 dakika kavurmak sokak simidi kokusunu birebir verir.",
+      "pairingNote": "Üçgen peynir ve çayla sıcak servis edilir."
+    },
+    {
+      "id": "corekotlu_kurabiye",
+      "name": "Çörekotlu Tuzlu Kurabiye",
+      "subtitle": "Sirkeli, mahlepli ve ağızda dağılan kıyır tuzlu kurabiye",
+      "origin": "Pastane Klasikleri",
+      "category": "hamur_isleri",
+      "tags": [
+        "vejetaryen",
+        "hamur_isi"
+      ],
+      "prepTimeMinutes": 35,
+      "difficulty": "Kolay",
+      "servingsBase": 8,
+      "coverImage": "file:///android_asset/covers/corekotlu_kurabiye.jpg",
+      "ingredients": [
+        {
+          "name": "Tereyağı (oda sıcaklığında)",
+          "amount": 125.0,
+          "unit": "gr",
+          "keyIngredient": "Tereyağı"
+        },
+        {
+          "name": "Sıvı yağ & elma sirkesi",
+          "amount": 0.5,
+          "unit": "su bardağı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Çörek otu",
+          "amount": 2.0,
+          "unit": "yemek kaşığı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Mahlep (isteğe bağlı) & tuz",
+          "amount": 1.0,
+          "unit": "çay kaşığı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Un & kabartma tozu",
+          "amount": 3.0,
+          "unit": "su bardağı",
+          "keyIngredient": "Un"
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Sirkeli tereyağlı hamuru yoğurun",
+          "instruction": "Tereyağı, sıvı yağ, yumurta akı, sirke, tuz, çörek otu ve unu 3 dk yoğurun.",
+          "illustrationKey": "step_chop_fine",
+          "timerSeconds": 180
+        },
+        {
+          "stepNumber": 2,
+          "title": "Minik lokmalık şekiller verin",
+          "instruction": "Hamurdan misket büyüklüğünde veya minik simit şeklinde parçalar hazırlayıp tepsiye dizin.",
+          "illustrationKey": "step_whisk_yogurt",
+          "timerSeconds": 0
+        },
+        {
+          "stepNumber": 3,
+          "title": "180°C fırında 20 dk pişirin",
+          "instruction": "Üzerine yumurta sarısı sürüp 180°C fırında 20 dk kızartın, soğuyunca servis edin.",
+          "illustrationKey": "step_serve_olive_oil",
+          "timerSeconds": 1200
+        }
+      ],
+      "chefTip": "İçine eklenen 1 yemek kaşığı elma sirkesi kurabiyeyi günlerce kıyır kıyır tutar.",
+      "pairingNote": "Kapalı kavanozda 1 hafta tazeliğini korur."
+    },
+    {
+      "id": "kruvasan_milfoy",
+      "name": "Pratik Çikolatalı Kruvasan",
+      "subtitle": "Milföy hamuruyla 20 dakikada çıtır katmanlı kruvasan",
+      "origin": "Pratik Pastane",
+      "category": "hamur_isleri",
+      "tags": [
+        "vejetaryen",
+        "tatli",
+        "hamur_isi"
+      ],
+      "prepTimeMinutes": 25,
+      "difficulty": "Kolay",
+      "servingsBase": 6,
+      "coverImage": "file:///android_asset/covers/kruvasan_milfoy.jpg",
+      "ingredients": [
+        {
+          "name": "Milföy hamuru (kare yapraklar)",
+          "amount": 6.0,
+          "unit": "adet",
+          "keyIngredient": "Milföy"
+        },
+        {
+          "name": "Sürülebilir çikolata veya bitter parça",
+          "amount": 100.0,
+          "unit": "gr",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Yumurta sarısı & pudra şekeri",
+          "amount": 1.0,
+          "unit": "adet",
+          "keyIngredient": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Milföyleri üçgen kesin",
+          "instruction": "Oda sıcaklığında hafifçe yumuşayan kare milföy yapraklarını çaprazlamasına kesip üçgenler elde edin.",
+          "illustrationKey": "step_chop_fine",
+          "timerSeconds": 0
+        },
+        {
+          "stepNumber": 2,
+          "title": "Çikolata koyup rulo sarın",
+          "instruction": "Geniş kenarına 1 tatlı kaşığı çikolata koyup uç kısmına doğru kruvasan şeklinde sarın.",
+          "illustrationKey": "step_whisk_yogurt",
+          "timerSeconds": 0
+        },
+        {
+          "stepNumber": 3,
+          "title": "190°C fırında 18 dk kızartın",
+          "instruction": "Üzerine yumurta sarısı sürüp 190°C fırında 18 dk kabarıp kızarana kadar pişirin; pudra şekeriyle sunun.",
+          "illustrationKey": "step_serve_olive_oil",
+          "timerSeconds": 1080
+        }
+      ],
+      "chefTip": "Milföyü çok ısıtmadan soğuğa yakınken sarıp hemen sıcak fırına verirseniz katları mükemmel açılır.",
+      "pairingNote": "Hafta sonu kahvaltılarının en hızlı tatlı sürprizidir."
     }
   ]
 }

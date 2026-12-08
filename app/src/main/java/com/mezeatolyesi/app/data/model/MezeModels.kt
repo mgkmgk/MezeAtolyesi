@@ -56,7 +56,9 @@ enum class MezeCategory(
     EGE_OTLARI("ege_otlari", "Peynir & Ege Otları", "Peynir & Ot"),
     DENIZ("deniz", "Deniz Ürünlü Mezeler", "Deniz"),
     ARA_SICAK("ara_sicak", "Ara Sıcaklar & Börekler", "Ara Sıcak"),
-    SALATALAR("salatalar", "Salatalar", "Salatalar");
+    SALATALAR("salatalar", "Salatalar", "Salatalar"),
+    KEKLER("kekler", "Kekler", "Kekler"),
+    HAMUR_ISLERI("hamur_isleri", "Poğaça & Hamur İşleri", "Hamur İşi");
 
     companion object {
         fun fromId(id: String): MezeCategory =

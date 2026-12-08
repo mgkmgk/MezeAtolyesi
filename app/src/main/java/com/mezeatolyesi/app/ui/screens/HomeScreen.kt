@@ -314,7 +314,7 @@ private fun EditorialHeader(
                 color = OliveInk
             )
             Text(
-                text = "Anadolu ve Ege sofralarından adım adım tarifler",
+                text = "Meze, ara sıcak, salata, kek ve hamur işleri",
                 style = MaterialTheme.typography.bodyMedium,
                 color = MutedOlive
             )
