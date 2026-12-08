@@ -2,9 +2,7 @@ package com.mezeatolyesi.app.ui.screens
 
 import android.app.Activity
 import android.view.WindowManager
-import androidx.annotation.DrawableRes
 import androidx.compose.foundation.BorderStroke
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -58,10 +56,9 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import com.mezeatolyesi.app.R
+import coil.compose.AsyncImage
 import com.mezeatolyesi.app.data.model.Meze
 import com.mezeatolyesi.app.ui.theme.CardSurface
 import com.mezeatolyesi.app.ui.theme.DeepForest
@@ -241,10 +238,10 @@ fun WorkshopScreen(
                     border = BorderStroke(1.dp, SoftBorder),
                     modifier = Modifier
                         .fillMaxWidth()
-                        .height(220.dp)
+                        .height(250.dp)
                 ) {
-                    Image(
-                        painter = painterResource(id = stepDrawableRes(step.illustrationKey)),
+                    AsyncImage(
+                        model = stepImageUri(step.illustrationKey, meze.coverImage),
                         contentDescription = step.title,
                         contentScale = ContentScale.Crop,
                         modifier = Modifier.fillMaxSize()
@@ -398,15 +395,15 @@ private fun StepTimerCard(initialSeconds: Int) {
     }
 }
 
-@DrawableRes
-private fun stepDrawableRes(key: String): Int = when (key) {
-    "step_butter_mint" -> R.drawable.step_butter_mint
-    "step_whisk_yogurt" -> R.drawable.step_whisk_yogurt
-    "step_roast_eggplant" -> R.drawable.step_roast_eggplant
-    "step_chop_fine" -> R.drawable.step_chop_fine
-    "step_blend_puree" -> R.drawable.step_blend_puree
-    "step_saute_olive_oil" -> R.drawable.step_saute_olive_oil
-    "step_fry_veggies" -> R.drawable.step_fry_veggies
-    "step_boil_drain" -> R.drawable.step_boil_drain
-    else -> R.drawable.step_serve_olive_oil
+private fun stepImageUri(key: String, mezeCoverImage: String): String = when (key) {
+    "step_serve_olive_oil" -> mezeCoverImage
+    "step_butter_mint",
+    "step_whisk_yogurt",
+    "step_roast_eggplant",
+    "step_chop_fine",
+    "step_blend_puree",
+    "step_saute_olive_oil",
+    "step_fry_veggies",
+    "step_boil_drain" -> "file:///android_asset/steps/$key.jpg"
+    else -> mezeCoverImage
 }
