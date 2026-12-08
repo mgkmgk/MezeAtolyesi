@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="180dp"
+    android:viewportWidth="240"
+    android:viewportHeight="180">
+    <path android:fillColor="#FBF8F3" android:pathData="M0,0h240v180h-240z"/>
+    <!-- Wooden cutting board -->
+    <path android:fillColor="#DFC6A2" android:pathData="M48,74 L180,74 C188,74 192,80 192,88 L192,130 C192,138 188,142 180,142 L48,142 C40,142 36,138 36,130 L36,88 C36,80 40,74 48,74 Z"/>
+    <path android:fillColor="#CBB089" android:pathData="M48,136 L180,136 L180,142 L48,142 Z"/>
+    <!-- Diced tomatoes and peppers -->
+    <path android:fillColor="#B84A32" android:pathData="M72,102h10v10h-10z M88,112h9v9h-9z M104,98h10v10h-10z M118,114h8v8h-8z"/>
+    <path android:fillColor="#2D6A4F" android:pathData="M84,96h8v8h-8z M102,115h8v8h-8z M124,102h9v9h-9z"/>
+    <!-- Chef's knife -->
+    <path android:fillColor="#57635B" android:pathData="M116,54 L164,86 L124,96 Z"/>
+    <path android:fillColor="#1E352B" android:pathData="M164,86 L196,104 C200,106 196,113 191,111 L159,93 Z"/>
+</vector>

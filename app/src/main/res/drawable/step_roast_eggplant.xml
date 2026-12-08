@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="180dp"
+    android:viewportWidth="240"
+    android:viewportHeight="180">
+    <path android:fillColor="#FBF8F3" android:pathData="M0,0h240v180h-240z"/>
+    <!-- Grill grate -->
+    <path android:strokeColor="#57635B" android:strokeWidth="3" android:strokeLineCap="round"
+        android:pathData="M48,118 L192,118 M60,126 L180,126"/>
+    <!-- Flames -->
+    <path android:fillColor="#C88D2A" android:pathData="M88,136 C84,126 92,120 96,114 C100,120 104,126 98,136 Z"/>
+    <path android:fillColor="#B84A32" android:pathData="M120,136 C115,123 123,115 128,108 C134,116 136,125 130,136 Z"/>
+    <path android:fillColor="#C88D2A" android:pathData="M148,136 C144,126 150,120 154,114 C158,120 160,126 156,136 Z"/>
+    <!-- Eggplant -->
+    <path android:fillColor="#3A243B" android:pathData="M68,94 C66,76 92,68 124,72 C150,75 168,84 166,98 C164,110 136,112 106,110 C80,108 70,106 68,94 Z"/>
+    <!-- Green calyx -->
+    <path android:fillColor="#2D6A4F" android:pathData="M158,84 L176,78 L172,92 L160,96 Z"/>
+    <!-- Charred grill marks -->
+    <path android:strokeColor="#1B101C" android:strokeWidth="2.5" android:strokeLineCap="round"
+        android:pathData="M90,82 L94,104 M112,80 L116,104 M134,82 L138,102"/>
+    <!-- Smoke curls -->
+    <path android:strokeColor="#C9BFA9" android:strokeWidth="2" android:strokeLineCap="round"
+        android:pathData="M98,60 Q94,50 102,42 M132,58 Q128,48 136,40"/>
+</vector>

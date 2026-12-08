@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="180dp"
+    android:viewportWidth="240"
+    android:viewportHeight="180">
+    <path android:fillColor="#FBF8F3" android:pathData="M0,0h240v180h-240z"/>
+    <path android:fillColor="#E9E1D3" android:pathData="M62,138a58,10 0 1,0 116,0a58,10 0 1,0 -116,0z"/>
+    <!-- Wide shallow ceramic plate -->
+    <path android:fillColor="#FFFFFF" android:pathData="M50,98 a70,22 0 1,0 140,0 a70,22 0 1,0 -140,0z"/>
+    <path android:strokeColor="#1E352B" android:strokeWidth="2.5" android:fillColor="#00000000"
+        android:pathData="M50,98 a70,22 0 1,0 140,0 a70,22 0 1,0 -140,0z"/>
+    <!-- Meze mound -->
+    <path android:fillColor="#F0E5D1" android:pathData="M68,98 a52,14 0 1,0 104,0 a52,14 0 1,0 -104,0z"/>
+    <!-- Olive oil bottle pouring -->
+    <path android:fillColor="#2D6A4F" android:pathData="M158,32 L182,42 L172,72 L148,62 Z"/>
+    <path android:fillColor="#1E352B" android:pathData="M148,62 L142,74 L148,76 L154,64 Z"/>
+    <!-- Golden olive oil stream -->
+    <path android:strokeColor="#C88D2A" android:strokeWidth="3.5" android:strokeLineCap="round"
+        android:pathData="M144,76 Q134,88 122,96"/>
+    <path android:fillColor="#C88D2A" android:pathData="M104,96 a18,5 0 1,0 36,0 a18,5 0 1,0 -36,0z"/>
+</vector>

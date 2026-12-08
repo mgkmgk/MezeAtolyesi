@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="180dp"
+    android:viewportWidth="240"
+    android:viewportHeight="180">
+    <path android:fillColor="#FBF8F3" android:pathData="M0,0h240v180h-240z"/>
+    <path android:fillColor="#E9E1D3" android:pathData="M64,136a56,10 0 1,0 112,0a56,10 0 1,0 -112,0z"/>
+    <!-- Pot -->
+    <path android:fillColor="#B84A32" android:pathData="M70,74 L170,74 L166,126 C166,133 156,136 120,136 C84,136 74,133 74,126 Z"/>
+    <path android:fillColor="#D97254" android:pathData="M70,74 a50,10 0 1,0 100,0 a50,10 0 1,0 -100,0z"/>
+    <!-- Handles -->
+    <path android:strokeColor="#1E352B" android:strokeWidth="4" android:fillColor="#00000000"
+        android:pathData="M70,86 C58,86 58,100 71,100 M170,86 C182,86 182,100 169,100"/>
+    <!-- Simmering liquid & chickpeas/beans -->
+    <path android:fillColor="#E3C48A" android:pathData="M78,74 a42,7 0 1,0 84,0 a42,7 0 1,0 -84,0z"/>
+    <path android:strokeColor="#C88D2A" android:strokeWidth="2.5" android:strokeLineCap="round"
+        android:pathData="M96,56 Q92,46 98,38 M120,52 Q116,42 122,34 M142,56 Q138,46 144,38"/>
+</vector>

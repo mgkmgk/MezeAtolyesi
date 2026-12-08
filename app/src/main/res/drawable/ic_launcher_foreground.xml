@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer terracotta ceramic plate rim (top-down meze plate, bold and unmistakable) -->
+    <path android:fillColor="#B84A32" android:pathData="M54,54m-31,0a31,31 0 1,0 62,0a31,31 0 1,0 -62,0"/>
+    <!-- Warm cream ceramic inner plate -->
+    <path android:fillColor="#FBF8F3" android:pathData="M54,54m-25,0a25,25 0 1,0 50,0a25,25 0 1,0 -50,0"/>
+    <!-- Creamy meze base with subtle swirl -->
+    <path android:fillColor="#F3EDE2" android:pathData="M54,54m-20,0a20,20 0 1,0 40,0a20,20 0 1,0 -40,0"/>
+    <!-- Golden olive oil swirl in center -->
+    <path android:strokeColor="#C88D2A" android:strokeWidth="3.2" android:strokeLineCap="round" android:fillColor="#00000000"
+        android:pathData="M43,54 C43,46 65,46 65,54 C65,62 46,62 46,55 C46,50 58,50 58,54"/>
+    <!-- Bright mint leaves & sumac/chili accents in the center -->
+    <path android:fillColor="#2D6A4F" android:pathData="M54,54 C48,51 46,45 51,42 C54,46 55,50 54,54 Z"/>
+    <path android:fillColor="#52946B" android:pathData="M54,54 C60,51 62,45 57,42 C54,46 53,50 54,54 Z"/>
+    <path android:fillColor="#B84A32" android:pathData="M42,48a1.8,1.8 0 1,0 3.6,0a1.8,1.8 0 1,0 -3.6,0"/>
+    <path android:fillColor="#B84A32" android:pathData="M62,59a1.8,1.8 0 1,0 3.6,0a1.8,1.8 0 1,0 -3.6,0"/>
+    <path android:fillColor="#B84A32" android:pathData="M47,63a1.5,1.5 0 1,0 3,0a1.5,1.5 0 1,0 -3,0"/>
+    <!-- Subtle fork & olive-oil drop accents flanking or on rim -->
+    <path android:fillColor="#C88D2A" android:pathData="M61,43a1.5,1.5 0 1,0 3,0a1.5,1.5 0 1,0 -3,0"/>
+</vector>

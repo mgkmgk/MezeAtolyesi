@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="180dp"
+    android:viewportWidth="240"
+    android:viewportHeight="180">
+    <path android:fillColor="#FBF8F3" android:pathData="M0,0h240v180h-240z"/>
+    <path android:fillColor="#E9E1D3" android:pathData="M62,134a58,10 0 1,0 116,0a58,10 0 1,0 -116,0z"/>
+    <!-- Ceramic mixing bowl -->
+    <path android:fillColor="#1E352B" android:pathData="M64,84 C64,122 86,134 120,134 C154,134 176,122 176,84 Z"/>
+    <path android:fillColor="#EFE8DA" android:pathData="M64,84 a56,14 0 1,0 112,0 a56,14 0 1,0 -112,0z"/>
+    <!-- Creamy yogurt swirl -->
+    <path android:fillColor="#FFFFFF" android:pathData="M72,84 a48,11 0 1,0 96,0 a48,11 0 1,0 -96,0z"/>
+    <path android:strokeColor="#D9CEBC" android:strokeWidth="2" android:strokeLineCap="round"
+        android:pathData="M95,84 C105,78 135,78 145,84 C135,90 105,90 95,84"/>
+    <!-- Whisk -->
+    <path android:strokeColor="#B84A32" android:strokeWidth="3.5" android:strokeLineCap="round"
+        android:pathData="M155,34 L125,78"/>
+    <path android:strokeColor="#57635B" android:strokeWidth="2" android:fillColor="#00000000"
+        android:pathData="M125,78 C116,86 114,92 120,92 C126,92 132,84 125,78 Z"/>
+    <path android:strokeColor="#57635B" android:strokeWidth="1.8" android:fillColor="#00000000"
+        android:pathData="M125,78 C120,86 122,92 126,91 C130,90 130,83 125,78"/>
+</vector>

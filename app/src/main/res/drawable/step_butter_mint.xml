@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="180dp"
+    android:viewportWidth="240"
+    android:viewportHeight="180">
+    <!-- Warm linen backdrop -->
+    <path android:fillColor="#FBF8F3" android:pathData="M0,0h240v180h-240z"/>
+    <!-- Soft shadow under pan -->
+    <path android:fillColor="#E9E1D3" android:pathData="M56,126a58,12 0 1,0 116,0a58,12 0 1,0 -116,0z"/>
+    <!-- Copper/terracotta small pan -->
+    <path android:fillColor="#B84A32" android:pathData="M60,95 C60,118 82,126 114,126 C146,126 168,118 168,95 Z"/>
+    <path android:fillColor="#D97254" android:pathData="M60,95 a54,14 0 1,0 108,0 a54,14 0 1,0 -108,0z"/>
+    <!-- Pan handle -->
+    <path android:fillColor="#1E352B" android:pathData="M166,93 L210,82 C214,81 216,86 212,88 L166,100 Z"/>
+    <!-- Melted golden butter pool -->
+    <path android:fillColor="#EAB64D" android:pathData="M74,95 a40,9 0 1,0 80,0 a40,9 0 1,0 -80,0z"/>
+    <!-- Mint / chili flecks -->
+    <path android:fillColor="#2D6A4F" android:pathData="M92,92 c3,-4 8,-3 9,1 c-3,3 -7,2 -9,-1z"/>
+    <path android:fillColor="#2D6A4F" android:pathData="M118,95 c4,-3 8,-1 8,3 c-4,2 -7,0 -8,-3z"/>
+    <path android:fillColor="#2D6A4F" android:pathData="M132,91 c3,-3 7,-2 7,2 c-3,2 -6,1 -7,-2z"/>
+    <!-- Aromatic steam lines -->
+    <path android:strokeColor="#C88D2A" android:strokeWidth="2.5" android:strokeLineCap="round"
+        android:pathData="M96,74 Q91,64 98,55 M114,70 Q109,59 116,49 M132,74 Q127,64 134,55"/>
+</vector>
