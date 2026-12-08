@@ -314,7 +314,7 @@ private fun EditorialHeader(
                 color = OliveInk
             )
             Text(
-                text = "Meze, ara sıcak, salata, kek ve hamur işleri",
+                text = "Meze, ara sıcak, salata, kek, hamur işi ve soslar",
                 style = MaterialTheme.typography.bodyMedium,
                 color = MutedOlive
             )

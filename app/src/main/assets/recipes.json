@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "mezes": [
     {
       "id": "haydari",
@@ -8131,6 +8131,838 @@
       ],
       "chefTip": "Milföyü çok ısıtmadan soğuğa yakınken sarıp hemen sıcak fırına verirseniz katları mükemmel açılır.",
       "pairingNote": "Hafta sonu kahvaltılarının en hızlı tatlı sürprizidir."
+    },
+    {
+      "id": "tarator_sos",
+      "name": "Cevizli Tarator Sos",
+      "subtitle": "Kalamar, midye ve kızartmaların vazgeçilmez cevizli sosu",
+      "origin": "Ege & Balıkçı",
+      "category": "soslar",
+      "tags": [
+        "10dk",
+        "pisirmesiz",
+        "vejetaryen"
+      ],
+      "prepTimeMinutes": 10,
+      "difficulty": "Kolay",
+      "servingsBase": 4,
+      "coverImage": "file:///android_asset/covers/tarator_sos.jpg",
+      "ingredients": [
+        {
+          "name": "Bayat beyaz ekmek içi (ıslatılıp sıkılmış)",
+          "amount": 2.0,
+          "unit": "dilim",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Ceviz içi",
+          "amount": 80.0,
+          "unit": "gr",
+          "keyIngredient": "Ceviz"
+        },
+        {
+          "name": "Süzme yoğurt",
+          "amount": 3.0,
+          "unit": "yemek kaşığı",
+          "keyIngredient": "Süzme yoğurt"
+        },
+        {
+          "name": "Sarımsak",
+          "amount": 2.0,
+          "unit": "diş",
+          "keyIngredient": "Sarımsak"
+        },
+        {
+          "name": "Limon suyu & zeytinyağı",
+          "amount": 4.0,
+          "unit": "yemek kaşığı",
+          "keyIngredient": "Zeytinyağı"
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ekmek içi ve cevizi çekin",
+          "instruction": "Suyu iyice sıkılmış ekmek içi, ceviz ve sarımsağı rondoda pürüzsüzleştirin.",
+          "illustrationKey": "step_blend_puree",
+          "timerSeconds": 0
+        },
+        {
+          "stepNumber": 2,
+          "title": "Yoğurt ve limonla bağlayın",
+          "instruction": "Süzme yoğurt ve taze limon suyunu ekleyip 2 dk krema kıvamına gelene dek çırpın.",
+          "illustrationKey": "step_whisk_yogurt",
+          "timerSeconds": 120
+        },
+        {
+          "stepNumber": 3,
+          "title": "Zeytinyağı gezdirip servis edin",
+          "instruction": "Küçük sos kasesine alıp üzerine sızma zeytinyağı ve ceviz parçası koyarak sunun.",
+          "illustrationKey": "step_serve_olive_oil",
+          "timerSeconds": 0
+        }
+      ],
+      "chefTip": "İçine 1 yemek kaşığı mayonez eklerseniz kıvamı çok daha parlak ve ipeksi olur.",
+      "pairingNote": "Kalamar tava, midye tava ve kızarmış sebzelerle mükemmeldir."
+    },
+    {
+      "id": "ev_mayonezi",
+      "name": "Ev Yapımı Mayonez",
+      "subtitle": "Yumurta sarısı, hardal ve limonla 5 dakikada ipeksi mayonez",
+      "origin": "Klasik Soslar",
+      "category": "soslar",
+      "tags": [
+        "10dk",
+        "pisirmesiz",
+        "vejetaryen"
+      ],
+      "prepTimeMinutes": 10,
+      "difficulty": "Orta",
+      "servingsBase": 4,
+      "coverImage": "file:///android_asset/covers/ev_mayonezi.jpg",
+      "ingredients": [
+        {
+          "name": "Yumurta sarısı (oda sıcaklığında)",
+          "amount": 2.0,
+          "unit": "adet",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Dijon hardalı",
+          "amount": 1.0,
+          "unit": "tatlı kaşığı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Limon suyu",
+          "amount": 1.0,
+          "unit": "yemek kaşığı",
+          "keyIngredient": "Limon"
+        },
+        {
+          "name": "Ayçiçek veya hafif zeytinyağı",
+          "amount": 200.0,
+          "unit": "ml",
+          "keyIngredient": "Zeytinyağı"
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Yumurta sarısı ve hardalı çırpın",
+          "instruction": "Yumurta sarısı, hardal, tuz ve limon suyunu derin kasede 1 dk çırpın.",
+          "illustrationKey": "step_whisk_yogurt",
+          "timerSeconds": 60
+        },
+        {
+          "stepNumber": 2,
+          "title": "Yağı sicim gibi incecik yedirin",
+          "instruction": "El blenderı veya çırpıcı çalışırken sıvı yağı damla damla, ardından ince sicim gibi ekleyip 3 dk koyulaştırın.",
+          "illustrationKey": "step_blend_puree",
+          "timerSeconds": 180
+        },
+        {
+          "stepNumber": 3,
+          "title": "Kavanoza alıp soğuk sunun",
+          "instruction": "Kıvam alınca cam kavanoza aktarıp buzdolabında dinlendirin.",
+          "illustrationKey": "step_serve_olive_oil",
+          "timerSeconds": 0
+        }
+      ],
+      "chefTip": "Tüm malzemelerin aynı oda sıcaklığında olması mayonezin kesilmesini tamamen önler.",
+      "pairingNote": "Patates kızartması, sandviç ve mezelerde baz sos olarak kullanılır."
+    },
+    {
+      "id": "balli_hardalli_sos",
+      "name": "Ballı Hardallı Sos",
+      "subtitle": "Salata, tavuk ve çıtır atıştırmalıklar için tatlı-ekşi sos",
+      "origin": "Modern Mutfak",
+      "category": "soslar",
+      "tags": [
+        "10dk",
+        "pisirmesiz",
+        "vejetaryen"
+      ],
+      "prepTimeMinutes": 5,
+      "difficulty": "Kolay",
+      "servingsBase": 4,
+      "coverImage": "file:///android_asset/covers/balli_hardalli_sos.jpg",
+      "ingredients": [
+        {
+          "name": "Tane veya Dijon hardal",
+          "amount": 2.0,
+          "unit": "yemek kaşığı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Süzme çiçek balı",
+          "amount": 2.0,
+          "unit": "yemek kaşığı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Limon suyu & elma sirkesi",
+          "amount": 2.0,
+          "unit": "yemek kaşığı",
+          "keyIngredient": "Limon"
+        },
+        {
+          "name": "Sızma zeytinyağı",
+          "amount": 4.0,
+          "unit": "yemek kaşığı",
+          "keyIngredient": "Zeytinyağı"
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Hardal ve balı homojenleştirin",
+          "instruction": "Küçük kasede hardal, bal, limon suyu ve elma sirkesini 1 dk çırpın.",
+          "illustrationKey": "step_whisk_yogurt",
+          "timerSeconds": 60
+        },
+        {
+          "stepNumber": 2,
+          "title": "Zeytinyağını ekleyip emülsifiye edin",
+          "instruction": "Sızma zeytinyağını azar azar ekleyerek parlak ve kıvamlı bir sos elde edin.",
+          "illustrationKey": "step_blend_puree",
+          "timerSeconds": 0
+        },
+        {
+          "stepNumber": 3,
+          "title": "Salata veya tavukla servis edin",
+          "instruction": "Küçük sosluğuna alıp taze çekilmiş karabiberle servis edin.",
+          "illustrationKey": "step_serve_olive_oil",
+          "timerSeconds": 0
+        }
+      ],
+      "chefTip": "İçine 1 yemek kaşığı süzme yoğurt eklerseniz kremsi bir tavuk dip sosuna dönüşür.",
+      "pairingNote": "Tavuk şiş, çıtır tavuk ve Akdeniz salatalarıyla harikadır."
+    },
+    {
+      "id": "feslegenli_pesto",
+      "name": "Fesleğenli Pesto Sos",
+      "subtitle": "Taze fesleğen, çam fıstığı, sarımsak ve parmesan uyumu",
+      "origin": "İtalyan & Akdeniz",
+      "category": "soslar",
+      "tags": [
+        "10dk",
+        "pisirmesiz",
+        "vejetaryen"
+      ],
+      "prepTimeMinutes": 10,
+      "difficulty": "Kolay",
+      "servingsBase": 4,
+      "coverImage": "file:///android_asset/covers/feslegenli_pesto.jpg",
+      "ingredients": [
+        {
+          "name": "Taze fesleğen yaprağı",
+          "amount": 1.0,
+          "unit": "büyük demet",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Çam fıstığı (veya ceviz)",
+          "amount": 40.0,
+          "unit": "gr",
+          "keyIngredient": "Ceviz"
+        },
+        {
+          "name": "Parmesan veya eski kaşar (rende)",
+          "amount": 50.0,
+          "unit": "gr",
+          "keyIngredient": "Kaşar peyniri"
+        },
+        {
+          "name": "Sarımsak",
+          "amount": 2.0,
+          "unit": "diş",
+          "keyIngredient": "Sarımsak"
+        },
+        {
+          "name": "Sızma zeytinyağı",
+          "amount": 100.0,
+          "unit": "ml",
+          "keyIngredient": "Zeytinyağı"
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fıstıkları hafifçe kavurun",
+          "instruction": "Çam fıstıklarını yağsız tavada kokusu çıkana dek 2 dk çevirip soğutun.",
+          "illustrationKey": "step_saute_olive_oil",
+          "timerSeconds": 120
+        },
+        {
+          "stepNumber": 2,
+          "title": "Fesleğen, sarımsak ve peyniri çekin",
+          "instruction": "Fesleğen yaprakları, fıstık, sarımsak, parmesan ve tuzu rondoda kısa darbelerle çekin.",
+          "illustrationKey": "step_blend_puree",
+          "timerSeconds": 0
+        },
+        {
+          "stepNumber": 3,
+          "title": "Zeytinyağı ile bağlayıp sunun",
+          "instruction": "Zeytinyağını azar azar ekleyip sos kıvamına getirin ve kavanoza alın.",
+          "illustrationKey": "step_serve_olive_oil",
+          "timerSeconds": 0
+        }
+      ],
+      "chefTip": "Fesleğenlerin kararmaması için rondoyu kesintisiz uzun süre değil, kısa aralıklarla çalıştırın.",
+      "pairingNote": "Makarna, kızarmış ekmek ve ızgara sebzelere çok yakışır."
+    },
+    {
+      "id": "domates_makarna_sosu",
+      "name": "Klasik Sarımsaklı Domates Sosu",
+      "subtitle": "Zeytinyağında ağır çekmiş taze domates, sarımsak ve fesleğen",
+      "origin": "Akdeniz Klasikleri",
+      "category": "soslar",
+      "tags": [
+        "vegan"
+      ],
+      "prepTimeMinutes": 25,
+      "difficulty": "Kolay",
+      "servingsBase": 4,
+      "coverImage": "file:///android_asset/covers/domates_makarna_sosu.jpg",
+      "ingredients": [
+        {
+          "name": "Olgun domates (rendelenmiş)",
+          "amount": 5.0,
+          "unit": "adet",
+          "keyIngredient": "Domates"
+        },
+        {
+          "name": "Sarımsak",
+          "amount": 4.0,
+          "unit": "diş",
+          "keyIngredient": "Sarımsak"
+        },
+        {
+          "name": "Zeytinyağı",
+          "amount": 4.0,
+          "unit": "yemek kaşığı",
+          "keyIngredient": "Zeytinyağı"
+        },
+        {
+          "name": "Domates salçası",
+          "amount": 1.0,
+          "unit": "tatlı kaşığı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Taze fesleğen & kekik",
+          "amount": 5.0,
+          "unit": "dal",
+          "keyIngredient": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Sarımsağı zeytinyağında kokutun",
+          "instruction": "İnce dilimlenmiş sarımsakları kısık ateşte yakmadan 2 dk zeytinyağında çevirin.",
+          "illustrationKey": "step_saute_olive_oil",
+          "timerSeconds": 120
+        },
+        {
+          "stepNumber": 2,
+          "title": "Domatesleri ekleyip 15 dk çektirin",
+          "instruction": "Rendelenmiş domates, salça ve 1 çay kaşığı şekeri ekleyip koyulaşana kadar 15 dk kaynatın.",
+          "illustrationKey": "step_boil_drain",
+          "timerSeconds": 900
+        },
+        {
+          "stepNumber": 3,
+          "title": "Taze fesleğenle ocaktan alın",
+          "instruction": "Ocaktan alıp taze fesleğen yapraklarını ekleyin ve sıcak veya ılık sunun.",
+          "illustrationKey": "step_serve_olive_oil",
+          "timerSeconds": 0
+        }
+      ],
+      "chefTip": "Sarımsağı yakmadan sadece aroması yağa geçecek kadar ısıtmak sosu acılaştırmaz.",
+      "pairingNote": "Makarna, kızartma, şakşuka ve köftelerin temel sosudur."
+    },
+    {
+      "id": "besamel_sos",
+      "name": "İpeksi Beşamel Sos",
+      "subtitle": "Tereyağlı kavrulmuş un, sıcak süt ve muskat rendesi",
+      "origin": "Klasik Mutfak",
+      "category": "soslar",
+      "tags": [
+        "vejetaryen"
+      ],
+      "prepTimeMinutes": 15,
+      "difficulty": "Kolay",
+      "servingsBase": 4,
+      "coverImage": "file:///android_asset/covers/besamel_sos.jpg",
+      "ingredients": [
+        {
+          "name": "Tereyağı",
+          "amount": 2.0,
+          "unit": "yemek kaşığı",
+          "keyIngredient": "Tereyağı"
+        },
+        {
+          "name": "Un",
+          "amount": 2.0,
+          "unit": "yemek kaşığı",
+          "keyIngredient": "Un"
+        },
+        {
+          "name": "Süt (oda sıcaklığında)",
+          "amount": 2.5,
+          "unit": "su bardağı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Tuz, karabiber & muskat rendesi",
+          "amount": 1.0,
+          "unit": "tutam",
+          "keyIngredient": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Tereyağında unu kavurun",
+          "instruction": "Eriyen tereyağında unu kokusu çıkıp hafif krem rengi alana dek 3 dk sürekli karıştırarak kavurun.",
+          "illustrationKey": "step_butter_mint",
+          "timerSeconds": 180
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sütü azar azar ekleyip çırpın",
+          "instruction": "Sütü bir yandan tel çırpıcıyla hızlıca çırparak ekleyin ve topaklanmadan 6 dk kaynatın.",
+          "illustrationKey": "step_whisk_yogurt",
+          "timerSeconds": 360
+        },
+        {
+          "stepNumber": 3,
+          "title": "Muskat ve karabiberle tamamlayın",
+          "instruction": "Göz göz olunca ocaktan alıp tuz, karabiber ve taze muskat rendesi ekleyip kullanın.",
+          "illustrationKey": "step_serve_olive_oil",
+          "timerSeconds": 0
+        }
+      ],
+      "chefTip": "Un kavrulurken sütü yavaş yavaş ve sürekli çırparak eklerseniz hiç topak oluşmaz.",
+      "pairingNote": "Fırın makarna, lazanya, graten ve et yemeklerinin üzerine dökülür."
+    },
+    {
+      "id": "yogurtlu_ranch_dip",
+      "name": "Dereotlu Sarımsaklı Dip Sos",
+      "subtitle": "Çıtır tavuk, patates ve sebze çubukları için ferah dip sos",
+      "origin": "Pratik Mutfak",
+      "category": "soslar",
+      "tags": [
+        "10dk",
+        "pisirmesiz",
+        "vejetaryen"
+      ],
+      "prepTimeMinutes": 5,
+      "difficulty": "Kolay",
+      "servingsBase": 4,
+      "coverImage": "file:///android_asset/covers/yogurtlu_ranch_dip.jpg",
+      "ingredients": [
+        {
+          "name": "Süzme yoğurt",
+          "amount": 200.0,
+          "unit": "gr",
+          "keyIngredient": "Süzme yoğurt"
+        },
+        {
+          "name": "Mayonez",
+          "amount": 2.0,
+          "unit": "yemek kaşığı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Taze dereotu & taze soğan",
+          "amount": 0.25,
+          "unit": "demet",
+          "keyIngredient": "Taze soğan"
+        },
+        {
+          "name": "Sarımsak tozu veya ezilmiş sarımsak",
+          "amount": 1.0,
+          "unit": "diş",
+          "keyIngredient": "Sarımsak"
+        },
+        {
+          "name": "Limon suyu",
+          "amount": 1.0,
+          "unit": "tatlı kaşığı",
+          "keyIngredient": "Limon"
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Yeşillikleri çok ince kıyın",
+          "instruction": "Dereotu ve taze soğanı bıçakla incecik doğrayın.",
+          "illustrationKey": "step_chop_fine",
+          "timerSeconds": 0
+        },
+        {
+          "stepNumber": 2,
+          "title": "Yoğurt ve mayonezle çırpın",
+          "instruction": "Süzme yoğurt, mayonez, limon suyu, sarımsak, tuz ve yeşillikleri 2 dk çırpın.",
+          "illustrationKey": "step_whisk_yogurt",
+          "timerSeconds": 120
+        },
+        {
+          "stepNumber": 3,
+          "title": "Soğutup sos kasesinde sunun",
+          "instruction": "Üzerine taze karabiber serperek kasede servis edin.",
+          "illustrationKey": "step_serve_olive_oil",
+          "timerSeconds": 0
+        }
+      ],
+      "chefTip": "Buzdolabında 20 dakika dinlenince yeşilliklerin aroması yoğurda tamamen geçer.",
+      "pairingNote": "Havuç/salatalık çubukları, cips ve mücver yanında harikadır."
+    },
+    {
+      "id": "nar_eksili_vinaigrette",
+      "name": "Nar Ekşili & Sumaklı Salata Sosu",
+      "subtitle": "Tüm yeşil salataları şölene çeviren klasik sos",
+      "origin": "Ege & Güneydoğu",
+      "category": "soslar",
+      "tags": [
+        "10dk",
+        "pisirmesiz",
+        "vegan"
+      ],
+      "prepTimeMinutes": 5,
+      "difficulty": "Kolay",
+      "servingsBase": 6,
+      "coverImage": "file:///android_asset/covers/nar_eksili_vinaigrette.jpg",
+      "ingredients": [
+        {
+          "name": "Hakiki nar ekşisi",
+          "amount": 3.0,
+          "unit": "yemek kaşığı",
+          "keyIngredient": "Nar ekşisi"
+        },
+        {
+          "name": "Limon suyu",
+          "amount": 2.0,
+          "unit": "yemek kaşığı",
+          "keyIngredient": "Limon"
+        },
+        {
+          "name": "Sızma zeytinyağı",
+          "amount": 6.0,
+          "unit": "yemek kaşığı",
+          "keyIngredient": "Zeytinyağı"
+        },
+        {
+          "name": "Sumak & kuru nane",
+          "amount": 1.0,
+          "unit": "tatlı kaşığı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Sarımsak (ezilmiş)",
+          "amount": 1.0,
+          "unit": "diş",
+          "keyIngredient": "Sarımsak"
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ekşileri ve baharatları karıştırın",
+          "instruction": "Kavanozda nar ekşisi, limon suyu, ezilmiş sarımsak, sumak, nane ve tuzu karıştırın.",
+          "illustrationKey": "step_whisk_yogurt",
+          "timerSeconds": 0
+        },
+        {
+          "stepNumber": 2,
+          "title": "Zeytinyağı ile çalkalayın",
+          "instruction": "Zeytinyağını ekleyip kavanozun kapağını kapatın ve sos kalınlaşana dek 1 dk kuvvetlice çalkalayın.",
+          "illustrationKey": "step_blend_puree",
+          "timerSeconds": 60
+        },
+        {
+          "stepNumber": 3,
+          "title": "Salataya gezdirip servis edin",
+          "instruction": "Servisten hemen önce salatanın üzerine döküp harmanlayın.",
+          "illustrationKey": "step_serve_olive_oil",
+          "timerSeconds": 0
+        }
+      ],
+      "chefTip": "Kavanozda çalkalamak yağ ve ekşinin ayrışmadan homojenleşmesini sağlar.",
+      "pairingNote": "Roka, gavurdağı ve mevsim salatalarının temel sosudur."
+    },
+    {
+      "id": "aci_biber_sosu",
+      "name": "Ev Usulü Acı Biber Sosu (Harissa)",
+      "subtitle": "Közlenmiş acı biber, sarımsak, kimyon ve kişnişli yoğun sos",
+      "origin": "Akdeniz",
+      "category": "soslar",
+      "tags": [
+        "kozleme",
+        "acili",
+        "vegan"
+      ],
+      "prepTimeMinutes": 25,
+      "difficulty": "Kolay",
+      "servingsBase": 6,
+      "coverImage": "file:///android_asset/covers/aci_biber_sosu.jpg",
+      "ingredients": [
+        {
+          "name": "Kırmızı kapya biber",
+          "amount": 3.0,
+          "unit": "adet",
+          "keyIngredient": "Kapya biber"
+        },
+        {
+          "name": "Kırmızı acı süs/chili biberi",
+          "amount": 5.0,
+          "unit": "adet",
+          "keyIngredient": "Kuru acı biber"
+        },
+        {
+          "name": "Sarımsak",
+          "amount": 4.0,
+          "unit": "diş",
+          "keyIngredient": "Sarımsak"
+        },
+        {
+          "name": "Kimyon, kişniş & tatlı toz biber",
+          "amount": 1.5,
+          "unit": "tatlı kaşığı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Zeytinyağı & limon suyu",
+          "amount": 5.0,
+          "unit": "yemek kaşığı",
+          "keyIngredient": "Zeytinyağı"
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Biberleri közleyip soyun",
+          "instruction": "Kapya ve acı biberleri 12 dk közleyip kabuk ve çekirdeklerini temizleyin.",
+          "illustrationKey": "step_roast_eggplant",
+          "timerSeconds": 720
+        },
+        {
+          "stepNumber": 2,
+          "title": "Baharatlarla püre haline getirin",
+          "instruction": "Biberler, sarımsak, kimyon, kişniş, limon suyu ve zeytinyağını rondoda 2 dk çekin.",
+          "illustrationKey": "step_blend_puree",
+          "timerSeconds": 120
+        },
+        {
+          "stepNumber": 3,
+          "title": "Kavanozda zeytinyağıyla saklayın",
+          "instruction": "Kaseye veya kavanoza alıp üzerini zeytinyağı ile kapatarak servis edin.",
+          "illustrationKey": "step_serve_olive_oil",
+          "timerSeconds": 0
+        }
+      ],
+      "chefTip": "Acılık seviyesini acı biberin tohumlarını çıkararak veya bırakarak ayarlayabilirsiniz.",
+      "pairingNote": "Çorbalardan ızgara etlere kadar her şeye derinlik katar."
+    },
+    {
+      "id": "mantarli_kremali_sos",
+      "name": "Kremalı Mantar Sosu",
+      "subtitle": "Tereyağında sote kestane mantarı, sarımsak ve krema",
+      "origin": "Dünya Mutfağı",
+      "category": "soslar",
+      "tags": [
+        "vejetaryen"
+      ],
+      "prepTimeMinutes": 15,
+      "difficulty": "Kolay",
+      "servingsBase": 4,
+      "coverImage": "file:///android_asset/covers/mantarli_kremali_sos.jpg",
+      "ingredients": [
+        {
+          "name": "Kestane veya kültür mantarı",
+          "amount": 250.0,
+          "unit": "gr",
+          "keyIngredient": "Mantar"
+        },
+        {
+          "name": "Sıvı krema",
+          "amount": 200.0,
+          "unit": "ml",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Tereyağı",
+          "amount": 1.5,
+          "unit": "yemek kaşığı",
+          "keyIngredient": "Tereyağı"
+        },
+        {
+          "name": "Sarımsak & taze kekik",
+          "amount": 2.0,
+          "unit": "diş",
+          "keyIngredient": "Sarımsak"
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Mantarları yüksek ateşte soteleyin",
+          "instruction": "İnce dilimlenmiş mantarları tereyağında suyunu salıp çekene kadar 7 dk soteleyin.",
+          "illustrationKey": "step_saute_olive_oil",
+          "timerSeconds": 420
+        },
+        {
+          "stepNumber": 2,
+          "title": "Sarımsak ve kremayı ekleyin",
+          "instruction": "Ezilmiş sarımsak, taze kekik ve sıvı kremayı ekleyip kısık ateşte sos koyulaşana dek 5 dk pişirin.",
+          "illustrationKey": "step_boil_drain",
+          "timerSeconds": 300
+        },
+        {
+          "stepNumber": 3,
+          "title": "Taze karabiberle sıcak sunun",
+          "instruction": "Kıvam alınca ocaktan alıp makarna veya ızgara tavuk/et üzerine dökün.",
+          "illustrationKey": "step_serve_olive_oil",
+          "timerSeconds": 0
+        }
+      ],
+      "chefTip": "Krema eklendikten sonra harlı kaynatmayın; kısık ateşte yavaşça koyulaşması gerekir.",
+      "pairingNote": "Izgara bonfile, tavuk şinitzel ve makarnalarla mükemmeldir."
+    },
+    {
+      "id": "ev_bbq_sosu",
+      "name": "Pekmezli Ev Yapımı BBQ Sos",
+      "subtitle": "Domates, üzüm pekmezi, elma sirkesi ve isli baharatlı sos",
+      "origin": "Amerikan & Izgara",
+      "category": "soslar",
+      "tags": [
+        "vegan"
+      ],
+      "prepTimeMinutes": 20,
+      "difficulty": "Kolay",
+      "servingsBase": 6,
+      "coverImage": "file:///android_asset/covers/ev_bbq_sosu.jpg",
+      "ingredients": [
+        {
+          "name": "Domates salçası veya püre",
+          "amount": 1.0,
+          "unit": "su bardağı",
+          "keyIngredient": "Domates"
+        },
+        {
+          "name": "Üzüm pekmezi veya esmer şeker",
+          "amount": 3.0,
+          "unit": "yemek kaşığı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Elma sirkesi",
+          "amount": 3.0,
+          "unit": "yemek kaşığı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Sarımsak tozu, kimyon & isli toz biber",
+          "amount": 2.0,
+          "unit": "tatlı kaşığı",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Hardal",
+          "amount": 1.0,
+          "unit": "yemek kaşığı",
+          "keyIngredient": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Tüm malzemeleri tencereye alın",
+          "instruction": "Domates püresi, pekmez, sirke, hardal, baharatlar ve yarım çay bardağı suyu çırpın.",
+          "illustrationKey": "step_whisk_yogurt",
+          "timerSeconds": 0
+        },
+        {
+          "stepNumber": 2,
+          "title": "Kısık ateşte 12 dakika çektirin",
+          "instruction": "Sürekli karıştırarak sos koyu ve parlak bir kıvam alana dek 12 dk kaynatın.",
+          "illustrationKey": "step_boil_drain",
+          "timerSeconds": 720
+        },
+        {
+          "stepNumber": 3,
+          "title": "Soğutup sos kabına alın",
+          "instruction": "Oda sıcaklığına gelince cam kavanoza aktarıp ızgaraların yanında sunun.",
+          "illustrationKey": "step_serve_olive_oil",
+          "timerSeconds": 0
+        }
+      ],
+      "chefTip": "İçine yarım çay kaşığı isli toz biber (smoked paprika) eklemek gerçek mangal aroması verir.",
+      "pairingNote": "Tavuk kanat, burger ve fırın patatesin en iyi dostudur."
+    },
+    {
+      "id": "cikolatali_ganaj_sos",
+      "name": "Parlak Çikolatalı Ganaj Sos",
+      "subtitle": "Kek, waffle ve tatlılar için 5 dakikada parlak çikolata sosu",
+      "origin": "Tatlı Sosları",
+      "category": "soslar",
+      "tags": [
+        "10dk",
+        "vejetaryen",
+        "tatli"
+      ],
+      "prepTimeMinutes": 10,
+      "difficulty": "Kolay",
+      "servingsBase": 6,
+      "coverImage": "file:///android_asset/covers/cikolatali_ganaj_sos.jpg",
+      "ingredients": [
+        {
+          "name": "Sıvı krema",
+          "amount": 200.0,
+          "unit": "ml",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Bitter veya sütlü kuvertür çikolata",
+          "amount": 180.0,
+          "unit": "gr",
+          "keyIngredient": ""
+        },
+        {
+          "name": "Tereyağı (parlaklık için)",
+          "amount": 1.0,
+          "unit": "tatlı kaşığı",
+          "keyIngredient": "Tereyağı"
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Kremayı kaynama noktasına getirin",
+          "instruction": "Kremayı küçük sos tenceresinde kenarlarından minik kabarcıklar çıkana dek 3 dk ısıtın (kaynatmayın).",
+          "illustrationKey": "step_butter_mint",
+          "timerSeconds": 180
+        },
+        {
+          "stepNumber": 2,
+          "title": "Çikolataları ekleyip eritin",
+          "instruction": "Ocaktan alıp ince doğranmış çikolatayı ekleyin; 2 dk bekleyip ortadan dışa doğru çırparak eritin.",
+          "illustrationKey": "step_whisk_yogurt",
+          "timerSeconds": 120
+        },
+        {
+          "stepNumber": 3,
+          "title": "Tereyağı ile parlatıp sunun",
+          "instruction": "1 tatlı kaşığı tereyağını yedirin, sos kabına alıp kek veya tatlıların üzerine gezdirin.",
+          "illustrationKey": "step_serve_olive_oil",
+          "timerSeconds": 0
+        }
+      ],
+      "chefTip": "Krema fokur fokur kaynarsa çikolatanın yağı ayrışır; sadece kenarları kabarcıklandığında ocaktan alın.",
+      "pairingNote": "Islak kek, profiterol, dondurma ve meyvelerle kullanılır."
     }
   ]
 }

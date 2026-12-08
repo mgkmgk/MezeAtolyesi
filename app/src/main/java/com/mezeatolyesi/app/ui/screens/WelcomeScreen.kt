@@ -205,7 +205,7 @@ fun WelcomeScreen(
                 Spacer(modifier = Modifier.height(10.dp))
 
                 Text(
-                    text = "Yılbaşı sofralarından çay saatine; 10 kategoride ${totalRecipesCount.coerceAtLeast(108)} özgün meze, ara sıcak, salata, kek ve hamur işi tarifi.",
+                    text = "Yılbaşı sofralarından çay saatine; 11 kategoride ${totalRecipesCount.coerceAtLeast(120)} özgün meze, ara sıcak, salata, kek, hamur işi ve sos tarifi.",
                     style = MaterialTheme.typography.bodyLarge,
                     color = MutedOlive,
                     textAlign = TextAlign.Center,
@@ -218,7 +218,7 @@ fun WelcomeScreen(
                     horizontalArrangement = Arrangement.spacedBy(8.dp),
                     verticalAlignment = Alignment.CenterVertically
                 ) {
-                    HighlightPill("${totalRecipesCount.coerceAtLeast(108)} Tarif")
+                    HighlightPill("${totalRecipesCount.coerceAtLeast(120)} Tarif")
                     HighlightPill("İnternetsiz")
                     HighlightPill("Adım Sayaçlı")
                 }
