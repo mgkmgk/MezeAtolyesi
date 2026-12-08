@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "mezes": [
     {
       "id": "haydari",
@@ -1445,7 +1445,7 @@
         {
           "stepNumber": 3,
           "title": "Domates sosuyla tamamlayın",
-          "instruction": "Zeytinyağında pişirdiğiniz sarımsaklı domates sosunu en üst katmana gezdirip maydanozla sunun.",
+          "instruction": "Zeytinyağında sarımsaklı domates sosunu 6 dk pişirip en üst katmana gezdirin ve maydanozla sunun.",
           "illustrationKey": "step_saute_olive_oil",
           "timerSeconds": 360
         }
@@ -1695,7 +1695,7 @@
         {
           "stepNumber": 1,
           "title": "Bol soğanlı iç harcı pişirin",
-          "instruction": "Zeytinyağında bol soğanı ve fıstığı kavurun; yıkanmış pirinci, kuş üzümünü, baharatları ve yarım su bardağı sıcak suyu ekleyip demleyin.",
+          "instruction": "Zeytinyağında bol soğanı ve fıstığı kavurun; yıkanmış pirinci, kuş üzümünü, baharatları ve yarım su bardağı sıcak suyu ekleyip 8 dk demleyin.",
           "illustrationKey": "step_saute_olive_oil",
           "timerSeconds": 480
         },
@@ -1786,7 +1786,7 @@
         {
           "stepNumber": 2,
           "title": "Soğanlı iç harcı soteleyin",
-          "instruction": "Piyazlık soğan, sarımsak, biber ve küp domatesi zeytinyağı ve şekerle suyunu çekene dek soteleyin.",
+          "instruction": "Piyazlık soğan, sarımsak, biber ve küp domatesi zeytinyağı ve şekerle suyunu çekene dek 7 dk soteleyin.",
           "illustrationKey": "step_saute_olive_oil",
           "timerSeconds": 420
         },
@@ -2102,7 +2102,7 @@
         {
           "stepNumber": 1,
           "title": "Mercimeği haşlayıp bulguru ekleyin",
-          "instruction": "Mercimeği 3 su bardağı suyla yumuşayana kadar 15 dk haşlayın; ocağı kapatıp bulguru ekleyin ve kapağını kapatıp 10 dk demleyin.",
+          "instruction": "Mercimeği 3 su bardağı suyla yumuşayana kadar 15 dk haşlayın; ocağı kapatıp bulguru ekleyin ve kapağını kapatıp demleyin.",
           "illustrationKey": "step_boil_drain",
           "timerSeconds": 900
         },
@@ -3039,7 +3039,7 @@
         {
           "stepNumber": 1,
           "title": "Pancarı haşlayıp rendeleyin",
-          "instruction": "Pancarları yumuşayana dek haşlayın, kabuklarını soyup rendenin ince tarafıyla rendeleyin.",
+          "instruction": "Pancarları yumuşayana dek 15 dk haşlayın, kabuklarını soyup rendenin ince tarafıyla rendeleyin.",
           "illustrationKey": "step_boil_drain",
           "timerSeconds": 900
         },
@@ -3798,7 +3798,7 @@
         {
           "stepNumber": 1,
           "title": "Bol soğanlı iç harcı hazırlayın",
-          "instruction": "Soğan ve fıstığı zeytinyağında kavurun; pirinç, kuş üzümü, baharatlar ve az sıcak su ekleyip yarı pişirin.",
+          "instruction": "Soğan ve fıstığı zeytinyağında kavurun; pirinç, kuş üzümü, baharatlar ve az sıcak su ekleyip 8 dk yarı pişirin.",
           "illustrationKey": "step_saute_olive_oil",
           "timerSeconds": 480
         },
@@ -4104,7 +4104,7 @@
         {
           "stepNumber": 1,
           "title": "Çiçekleri temizleyip harcı pişirin",
-          "instruction": "Kabak çiçeklerinin içindeki sarı polenleri dikkatlice koparın. Soğan, pirinç ve yeşillikli harcı hafifçe kavurup demleyin.",
+          "instruction": "Kabak çiçeklerinin içindeki sarı polenleri dikkatlice koparın. Soğan, pirinç ve yeşillikli harcı 6 dk hafifçe kavurup demleyin.",
           "illustrationKey": "step_saute_olive_oil",
           "timerSeconds": 360
         },
@@ -4181,7 +4181,7 @@
         {
           "stepNumber": 1,
           "title": "Soğanlı tahinli iç harcı pişirin",
-          "instruction": "Bol piyazlık soğanı tuzla ovup kısık ateşte karamelize edin; tahin, fıstık, kuş üzümü, tarçın ve yenibaharla karıştırın.",
+          "instruction": "Bol piyazlık soğanı tuzla ovup kısık ateşte 15 dk karamelize edin; tahin, fıstık, kuş üzümü, tarçın ve yenibaharla karıştırın.",
           "illustrationKey": "step_saute_olive_oil",
           "timerSeconds": 900
         },
@@ -4558,7 +4558,7 @@
         {
           "stepNumber": 1,
           "title": "Tavuğu haşlayıp ince didikleyin",
-          "instruction": "Tavuğu tuzlu suda haşlayıp suyunu ayırın; etleri incecik liflerine ayırın.",
+          "instruction": "Tavuğu tuzlu suda 20 dk haşlayıp suyunu ayırın; etleri incecik liflerine ayırın.",
           "illustrationKey": "step_boil_drain",
           "timerSeconds": 1200
         },
@@ -4762,7 +4762,7 @@
         {
           "stepNumber": 1,
           "title": "Biberleri közleyip şerit kesin",
-          "instruction": "Közlenip soyulmuş kapya biberleri 3-4 cm genişliğinde uzun şeritler halinde kesin.",
+          "instruction": "Közlenmiş kapya biberleri 10 dk dinlendirip kabuklarını soyun, 3-4 cm genişliğinde uzun şeritler halinde kesin.",
           "illustrationKey": "step_roast_eggplant",
           "timerSeconds": 600
         },
@@ -4846,7 +4846,7 @@
         {
           "stepNumber": 2,
           "title": "Baharatlı iç pilavı hazırlayın",
-          "instruction": "Bol soğanı zeytinyağında kavurun; pirinç, fıstık, kuş üzümü, yenibahar ve tarçını ekleyip az suyla yarı pişirin.",
+          "instruction": "Bol soğanı zeytinyağında kavurun; pirinç, fıstık, kuş üzümü, yenibahar ve tarçını ekleyip az suyla 8 dk yarı pişirin.",
           "illustrationKey": "step_saute_olive_oil",
           "timerSeconds": 480
         },
@@ -5271,7 +5271,7 @@
         {
           "stepNumber": 1,
           "title": "Kıymalı ve bulgurlu harcı kavurun",
-          "instruction": "Soğan ve kıymayı kavurun; sıcak suyla şişirilmiş ince bulguru, cevizi, tuz ve karabiberi ekleyip soğutun.",
+          "instruction": "Soğan ve kıymayı 10 dk kavurun; sıcak suyla şişirilmiş ince bulguru, cevizi, tuz ve karabiberi ekleyip soğutun.",
           "illustrationKey": "step_saute_olive_oil",
           "timerSeconds": 600
         },
@@ -5337,7 +5337,7 @@
         {
           "stepNumber": 1,
           "title": "Ispanaklı harcı hazırlayın",
-          "instruction": "Yıkanıp doğranmış ıspanağı soğanla soteleyin veya çiğden tuzla ovup beyaz peynirle karıştırın.",
+          "instruction": "Yıkanıp doğranmış ıspanağı soğanla 5 dk soteleyip beyaz peynirle karıştırın.",
           "illustrationKey": "step_saute_olive_oil",
           "timerSeconds": 300
         },
@@ -5423,9 +5423,9 @@
         {
           "stepNumber": 3,
           "title": "Kısık ateşte çevirerek pişirin",
-          "instruction": "Kapağı kapalı kısık ateşte altı kızarana dek 8 dk pişirin, kapakla ters çevirip diğer yüzünü 7 dk kızartın.",
+          "instruction": "Kapağı kapalı kısık ateşte altı kızarana dek 8 dk pişirin, kapakla ters çevirip diğer yüzünü 7 dk (toplam 15 dk) kızartın.",
           "illustrationKey": "step_saute_olive_oil",
-          "timerSeconds": 480
+          "timerSeconds": 900
         }
       ],
       "chefTip": "Ocağın altı mutlaka kısık olmalı ki içi su böreği gibi yumuşacık pişerken dışı yanmasın.",
@@ -5495,9 +5495,9 @@
         {
           "stepNumber": 3,
           "title": "Kaşıkla döküp kızartın",
-          "instruction": "Az yağlı kızgın tavada her iki yüzünü 3'er dakika altın rengi olana dek kızartın.",
+          "instruction": "Az yağlı kızgın tavada her iki yüzünü 3'er dakika (toplam 6 dk) altın rengi olana dek kızartın.",
           "illustrationKey": "step_fry_veggies",
-          "timerSeconds": 180
+          "timerSeconds": 360
         }
       ],
       "chefTip": "Kabakların suyunu ne kadar iyi sıkarsanız o kadar az un kullanır ve mücveriniz o kadar hafif olur.",
@@ -5632,9 +5632,9 @@
         {
           "stepNumber": 3,
           "title": "Kaşarla fırınlayın",
-          "instruction": "200°C fırında 12 dk pişirin; üzerine kaşar peyniri koyup eriyip kızarana kadar 5 dk daha fırınlayın.",
+          "instruction": "200°C fırında 12 dk pişirin; üzerine kaşar peyniri koyup eriyip kızarana kadar 5 dk daha (toplam 17 dk) fırınlayın.",
           "illustrationKey": "step_fry_veggies",
-          "timerSeconds": 720
+          "timerSeconds": 1020
         }
       ],
       "chefTip": "Mantarların kendi suyu tereyağıyla birleşip şapka içinde nefis bir sos oluşturur.",
@@ -5766,14 +5766,14 @@
         {
           "stepNumber": 1,
           "title": "Cevizli kıymalı harcı dondurun",
-          "instruction": "Soğan, kıyma, ceviz ve baharatları kavurup soğuması ve donması için buzdolabına kaldırın.",
+          "instruction": "Soğan, kıyma, ceviz ve baharatları 10 dk kavurup soğuması ve donması için buzdolabına kaldırın.",
           "illustrationKey": "step_saute_olive_oil",
           "timerSeconds": 600
         },
         {
           "stepNumber": 2,
           "title": "Bulgur ve irmik hamurunu yoğurun",
-          "instruction": "Sıcak suyla ıslatılmış bulgur, irmik, salça ve unu sakız gibi olana dek yoğurup incecik açın.",
+          "instruction": "Sıcak suyla ıslatılmış bulgur, irmik, salça ve unu sakız gibi olana dek 10 dk yoğurup incecik açın.",
           "illustrationKey": "step_chop_fine",
           "timerSeconds": 600
         },
@@ -5858,7 +5858,7 @@
         {
           "stepNumber": 3,
           "title": "Sarımsaklı domates sosuyla harmanlayın",
-          "instruction": "Zeytinyağında kavrulmuş sarımsak, salça ve rendelenmiş domates sosunu köftelerin üzerine döküp maydanozla sunun.",
+          "instruction": "Zeytinyağında kavrulmuş sarımsak, salça ve rendelenmiş domates sosunu 5 dk pişirip köftelerin üzerine dökün, maydanozla sunun.",
           "illustrationKey": "step_saute_olive_oil",
           "timerSeconds": 300
         }
@@ -6065,7 +6065,7 @@
           "title": "Kırmızı lahanayı limonla ovun",
           "instruction": "İnce kıyılmış kırmızı lahanayı 1 tutam tuz ve limon suyuyla 1 dakika ovup yumuşatın.",
           "illustrationKey": "step_chop_fine",
-          "timerSeconds": 0
+          "timerSeconds": 60
         },
         {
           "stepNumber": 2,
@@ -6722,7 +6722,7 @@
         {
           "stepNumber": 1,
           "title": "Patatesleri kabuklu haşlayıp küp doğrayın",
-          "instruction": "Patatesleri dağılmadan haşlayın, ılınınca soyup lokmalık küpler doğrayın.",
+          "instruction": "Patatesleri dağılmadan 20 dk haşlayın, ılınınca soyup lokmalık küpler doğrayın.",
           "illustrationKey": "step_boil_drain",
           "timerSeconds": 1200
         },
@@ -6793,7 +6793,7 @@
         {
           "stepNumber": 1,
           "title": "Tavuğu mühürleyip ekmekleri kızartın",
-          "instruction": "Tavuk göğsünü zeytinyağı ve kekikle tavada her yüzü 4 dk kızartıp dilimleyin. Küp ekmekleri sarımsaklı yağda kıtırlaştırın.",
+          "instruction": "Tavuk göğsünü zeytinyağı ve kekikle tavada her yüzü 4 dk (toplam 8 dk) kızartıp dilimleyin. Küp ekmekleri sarımsaklı yağda kıtırlaştırın.",
           "illustrationKey": "step_saute_olive_oil",
           "timerSeconds": 480
         },
