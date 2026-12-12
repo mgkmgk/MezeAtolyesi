@@ -11,7 +11,6 @@ import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -50,10 +49,7 @@ import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.draw.scale
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.platform.LocalUriHandler
-import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.unit.dp
 import coil.compose.AsyncImage
 import com.mezeatolyesi.app.ui.theme.CardSurface
@@ -224,55 +220,27 @@ fun WelcomeScreen(
                 }
             }
 
-            val uriHandler = LocalUriHandler.current
-
-            // Credit + Start App CTA
-            Column(
-                horizontalAlignment = Alignment.CenterHorizontally,
-                modifier = Modifier.fillMaxWidth()
+            // Start App CTA
+            Button(
+                onClick = onStartApp,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(56.dp),
+                shape = RoundedCornerShape(16.dp),
+                colors = ButtonDefaults.buttonColors(containerColor = Terracotta)
             ) {
                 Text(
-                    text = "Tasarım ve Geliştirme: Murat Göksun KIRLI",
-                    style = MaterialTheme.typography.labelMedium,
-                    fontWeight = FontWeight.SemiBold,
-                    color = OliveInk,
-                    textAlign = TextAlign.Center
+                    text = "Uygulamayı Başlat",
+                    style = MaterialTheme.typography.titleMedium,
+                    color = Color.White
                 )
-                Spacer(modifier = Modifier.height(2.dp))
-                Text(
-                    text = "www.muratgoksun.com.tr",
-                    style = MaterialTheme.typography.labelMedium,
-                    color = Terracotta,
-                    textDecoration = TextDecoration.Underline,
-                    textAlign = TextAlign.Center,
-                    modifier = Modifier.clickable {
-                        uriHandler.openUri("https://www.muratgoksun.com.tr")
-                    }
+                Spacer(modifier = Modifier.width(8.dp))
+                Icon(
+                    imageVector = Icons.AutoMirrored.Rounded.ArrowForward,
+                    contentDescription = null,
+                    tint = Color.White,
+                    modifier = Modifier.size(20.dp)
                 )
-
-                Spacer(modifier = Modifier.height(14.dp))
-
-                Button(
-                    onClick = onStartApp,
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .height(56.dp),
-                    shape = RoundedCornerShape(16.dp),
-                    colors = ButtonDefaults.buttonColors(containerColor = Terracotta)
-                ) {
-                    Text(
-                        text = "Uygulamayı Başlat",
-                        style = MaterialTheme.typography.titleMedium,
-                        color = Color.White
-                    )
-                    Spacer(modifier = Modifier.width(8.dp))
-                    Icon(
-                        imageVector = Icons.AutoMirrored.Rounded.ArrowForward,
-                        contentDescription = null,
-                        tint = Color.White,
-                        modifier = Modifier.size(20.dp)
-                    )
-                }
             }
         }
     }

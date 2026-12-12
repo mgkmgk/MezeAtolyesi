@@ -43,6 +43,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -62,6 +63,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import coil.compose.AsyncImage
+import com.mezeatolyesi.app.ads.BannerAdBar
 import com.mezeatolyesi.app.data.model.Meze
 import com.mezeatolyesi.app.data.model.MezeCategory
 import com.mezeatolyesi.app.ui.theme.CardSurface
@@ -88,16 +90,16 @@ fun HomeScreen(
 ) {
     var showPantrySheet by remember { mutableStateOf(false) }
 
-    Box(
-        modifier = Modifier
-            .fillMaxSize()
-            .background(LinenBackground)
-    ) {
+    Scaffold(
+        containerColor = LinenBackground,
+        bottomBar = { BannerAdBar() }
+    ) { innerPadding ->
         LazyColumn(
             modifier = Modifier
                 .fillMaxSize()
+                .padding(innerPadding)
                 .statusBarsPadding(),
-            contentPadding = PaddingValues(bottom = 32.dp)
+            contentPadding = PaddingValues(bottom = 24.dp)
         ) {
             item {
                 EditorialHeader(

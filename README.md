@@ -15,9 +15,7 @@ En güncel APK dosyasını doğrudan indirip telefonunuza kurabilirsiniz:
 
 ## Teknolojiler
 - Kotlin & Jetpack Compose (Material 3)
+- Google AdMob (Banner & Geçiş Reklamı)
 - Coil (görsel yükleme & önbellekleme)
 - Kotlinx Serialization & OkHttp
 - `Playfair Display` + `Plus Jakarta Sans` tipografisi
-
----
-Tasarım ve Geliştirme: **Murat Göksun KIRLI** — [www.muratgoksun.com.tr](https://www.muratgoksun.com.tr)

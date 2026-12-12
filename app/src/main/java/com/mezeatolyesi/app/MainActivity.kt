@@ -12,6 +12,8 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
+import com.google.android.gms.ads.MobileAds
+import com.mezeatolyesi.app.ads.InterstitialAdHelper
 import com.mezeatolyesi.app.ui.screens.HomeScreen
 import com.mezeatolyesi.app.ui.screens.MezeDetailScreen
 import com.mezeatolyesi.app.ui.screens.WelcomeScreen
@@ -22,6 +24,8 @@ import com.mezeatolyesi.app.ui.viewmodel.MezeViewModel
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        MobileAds.initialize(this)
+        InterstitialAdHelper.preload(this)
         enableEdgeToEdge()
         setContent {
             MezeAtolyesiTheme {
@@ -80,7 +84,11 @@ class MainActivity : ComponentActivity() {
                         val meze = viewModel.getMezeById(mezeId) ?: return@composable
                         WorkshopScreen(
                             meze = meze,
-                            onFinish = { navController.popBackStack() }
+                            onFinish = {
+                                InterstitialAdHelper.showOnWorkshopComplete(this@MainActivity) {
+                                    navController.popBackStack()
+                                }
+                            }
                         )
                     }
                 }
