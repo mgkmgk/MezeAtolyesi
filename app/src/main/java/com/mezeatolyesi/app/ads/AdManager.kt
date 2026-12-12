@@ -23,13 +23,11 @@ import com.mezeatolyesi.app.ui.theme.LinenBackground
 import com.mezeatolyesi.app.ui.theme.SoftBorder
 
 /**
- * AdMob kimlikleri.
- * Play Store yayinindan once buradaki Google resmi test kimliklerini
- * kendi gercek AdMob Banner ve Gecis (Interstitial) reklam kimliklerinizle degistirin.
+ * Meze Atolyesi gercek Google AdMob reklam birimi kimlikleri.
  */
 object AdConfig {
-    const val BANNER_AD_UNIT_ID = "ca-app-pub-3940256099942544/6300978111"
-    const val INTERSTITIAL_AD_UNIT_ID = "ca-app-pub-3940256099942544/1033173712"
+    const val BANNER_AD_UNIT_ID = "ca-app-pub-4389011073346456/9454130139"
+    const val INTERSTITIAL_AD_UNIT_ID = "ca-app-pub-4389011073346456/1926993906"
 }
 
 @Composable

@@ -12,10 +12,10 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.MezeAtolyesi">
 
-        <!-- Google AdMob App ID (Yayinlamadan once gercek AdMob App ID'niz ile degistirin) -->
+        <!-- Google AdMob App ID (Meze Atolyesi) -->
         <meta-data
             android:name="com.google.android.gms.ads.APPLICATION_ID"
-            android:value="ca-app-pub-3940256099942544~3347511713" />
+            android:value="ca-app-pub-4389011073346456~2018172440" />
 
         <activity
             android:name=".MainActivity"

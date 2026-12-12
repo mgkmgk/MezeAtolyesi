@@ -2,16 +2,13 @@
 
 Bu proje Google Play Store gereksinimlerine göre hazırlanmıştır (`targetSdk = 35`, `minSdk = 26`, imzalı `.aab` + R8/ProGuard + AdMob).
 
-## 1. Yayınlamadan Önce Gerçek AdMob Kimliklerini Girin
-Şu an uygulamada Google'ın **resmi test kimlikleri** tanımlıdır. Yayınlamadan önce AdMob hesabınızdan alacağınız gerçek kimliklerle şu **2 dosyayı** güncelleyin:
+## 1. AdMob Kimlikleri (Tamamlandı)
+Gerçek Google AdMob kimlikleriniz uygulamaya tanımlanmıştır:
+- **AdMob App ID:** `ca-app-pub-4389011073346456~2018172440` (`AndroidManifest.xml`)
+- **Banner (`Meze Atolyesi Banner`):** `ca-app-pub-4389011073346456/9454130139` (`AdManager.kt`)
+- **Geçiş (`Meze Atolyesi Gecis`):** `ca-app-pub-4389011073346456/1926993906` (`AdManager.kt`)
 
-1. `app/src/main/AndroidManifest.xml`
-   - `com.google.android.gms.ads.APPLICATION_ID` değerini gerçek **AdMob App ID** (`ca-app-pub-...~...`) ile değiştirin.
-2. `app/src/main/java/com/mezeatolyesi/app/ads/AdManager.kt`
-   - `BANNER_AD_UNIT_ID` → Gerçek **Banner** birim kimliği
-   - `INTERSTITIAL_AD_UNIT_ID` → Gerçek **Geçiş (Interstitial)** birim kimliği
-
-> Not: Gerçek kimlikleri girdikten sonra `.\gradlew.bat bundleRelease` komutunu çalıştırıp yeni `app/build/outputs/bundle/release/app-release.aab` dosyasını Play Console'a yükleyin.
+> Not: Google Play'de yayınladıktan sonra AdMob panelinden *Uygulama ayarları → Mağaza bağlantısı* üzerinden uygulamanızı Google Play mağazasına bağlamayı unutmayın. Kendi cihazınızda test ederken gerçek reklamlara tıklamayın.
 
 ## 2. Release Keystore (Çok Önemli — Kaybetmeyin!)
 - İmza dosyası: `keystore/meze-release.jks`
